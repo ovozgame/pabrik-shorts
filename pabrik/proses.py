@@ -54,10 +54,24 @@ def _ambil_naskah(cfg, log, topik):
         if not p:
             raise RuntimeError(f"Belum ada naskah untuk '{topik}' di bank. Minta Claude di chat: tulis naskah tentang {topik}")
         return p
+    # Lewati naskah yang judulnya sudah ada di channel (mis. sudah diunggah dari mesin lain).
+    try:
+        ada = {v["judul"].strip().lower() for v in unggah.daftar_upload()} if unggah.sudah_login() else set()
+    except Exception:
+        ada = set()
+    for p in nk.daftar():
+        try:
+            judul = nk.muat(p)["judul"].strip().lower()
+        except Exception as e:
+            log.info(f"Naskah {p.name} dilewati: {e}")
+            continue
+        if judul in ada:
+            log.info(f"Naskah '{judul}' sudah tayang di channel, dipindah ke terpakai.")
+            nk.tandai_terpakai(p)
+            continue
+        return p
+    isi_ulang(cfg, log)
     bank = nk.daftar()
-    if not bank:
-        isi_ulang(cfg, log)
-        bank = nk.daftar()
     if not bank:
         raise RuntimeError("Bank naskah kosong. Minta Claude di chat: isi naskah lagi")
     return bank[0]
@@ -167,6 +181,28 @@ def unggah_entri(meta, cfg, log, privasi=None):
     return meta
 
 
+def _wib():
+    from datetime import timezone
+
+    return timezone(timedelta(hours=7))
+
+
+def tayang_hari_ini(cfg):
+    """Judul video yang terbit hari ini (WIB): dari channel YouTube, ditambah riwayat lokal."""
+    hari = datetime.now(_wib()).date()
+    judul = []
+    try:
+        judul = [v["judul"] for v in unggah.daftar_upload(20) if v["terbit"].astimezone(_wib()).date() == hari]
+    except Exception:  # API tidak terjangkau: pakai riwayat lokal saja
+        pass
+    for r in baca_riwayat():
+        w = r.get("waktu_unggah")
+        if r.get("status") == "diunggah" and w and datetime.fromisoformat(w).date() == datetime.now().date():
+            if r["judul"] not in judul:
+                judul.append(r["judul"])
+    return judul
+
+
 def tertunda():
     return [r for r in baca_riwayat() if r.get("status") == "belum_diunggah" and Path(r.get("file", "")).exists()]
 
@@ -190,11 +226,10 @@ def otomatis():
         log.info("Belum login YouTube (shorts login). Putaran dilewati supaya GPU tidak dipakai percuma.")
         return None
     _bersihkan_lama(log)
-    # Target 1 video per hari: kalau hari ini sudah ada yang tayang (mis. lewat perintah manual), putaran dilewati.
-    hari_ini = datetime.now().date().isoformat()
-    sudah = [r for r in baca_riwayat() if r.get("status") == "diunggah" and str(r.get("waktu_unggah", "")).startswith(hari_ini)]
-    if sudah and cfg.get("maks_upload_per_hari", 1) <= len(sudah):
-        log.info(f"Hari ini sudah ada {len(sudah)} video tayang ({sudah[-1]['judul']}). Putaran dilewati.")
+    # Target 1 video per hari (tanggal WIB), dicek langsung ke channel supaya laptop & cloud tidak dobel upload.
+    sudah = tayang_hari_ini(cfg)
+    if len(sudah) >= cfg.get("maks_upload_per_hari", 1):
+        log.info(f"Hari ini sudah ada {len(sudah)} video tayang ({sudah[0]}). Putaran dilewati.")
         return None
     antre = tertunda()
     if antre:

@@ -73,13 +73,15 @@ def cmd_laporan(a):
     from . import naskah as nk
     from .dasar import AKAR, D_LOG
 
-    akhir = datetime.now()
+    from datetime import timezone
+
+    wib = timezone(timedelta(hours=7))
+    akhir = datetime.now(wib)
     mulai = akhir - timedelta(days=a.hari)
-    r = baca_riwayat()
-    tayang = [x for x in r if x.get("status") == "diunggah" and x.get("waktu_unggah")
-              and datetime.fromisoformat(x["waktu_unggah"]) >= mulai]
-    semua_id = [x["youtube_id"] for x in r if x.get("youtube_id")]
-    stat = unggah.statistik_video(semua_id) if semua_id else {}
+    # Data dari channel langsung, supaya laporan sama benar di laptop maupun di server cloud.
+    tayang = [{"youtube_id": v["id"], "judul": v["judul"], "url": f"https://youtube.com/shorts/{v['id']}"}
+              for v in unggah.daftar_upload() if v["terbit"] >= mulai]
+    stat = unggah.statistik_video([x["youtube_id"] for x in tayang]) if tayang else {}
     ch = unggah.info_channel() or {}
     snap_f = AKAR / "laporan" / "snapshot.json"
     lalu = json.loads(snap_f.read_text(encoding="utf-8")) if snap_f.exists() else {}
@@ -97,7 +99,7 @@ def cmd_laporan(a):
     gagal = []
     for f in sorted(D_LOG.glob("*.log")):
         try:
-            if datetime.strptime(f.stem, "%Y-%m-%d") >= mulai.replace(hour=0, minute=0):
+            if datetime.strptime(f.stem, "%Y-%m-%d").date() >= mulai.date():
                 gagal += [b.strip() for b in f.read_text(encoding="utf-8", errors="replace").splitlines()
                           if "GAGAL" in b or "gagal, akan dicoba" in b]
         except ValueError:
@@ -108,6 +110,15 @@ def cmd_laporan(a):
     (AKAR / "laporan" / f"{akhir:%Y-%m-%d}.md").write_text(teks, encoding="utf-8")
     snap_f.write_text(json.dumps({"waktu": akhir.isoformat(timespec="seconds"), **ch}, ensure_ascii=False), encoding="utf-8")
     _cetak(teks)
+
+
+def cmd_judul_channel(a):
+    from datetime import timedelta, timezone
+
+    v = unggah.daftar_upload()
+    _cetak(f"{len(v)} video di channel (terbaru dulu, waktu WIB):")
+    for x in v:
+        _cetak(f"{x['terbit'].astimezone(timezone(timedelta(hours=7))):%Y-%m-%d %H:%M}  {x['judul']}")
 
 
 def cmd_tambah_naskah(a):
@@ -277,6 +288,7 @@ def main(argv=None):
     j = sub.add_parser("jadwal")
     j.add_argument("jam", nargs="*")
     sub.add_parser("naskah")
+    sub.add_parser("judul-channel")
     lp = sub.add_parser("laporan")
     lp.add_argument("--hari", type=int, default=7)
     tn = sub.add_parser("tambah-naskah")
@@ -292,7 +304,7 @@ def main(argv=None):
     a = p.parse_args(argv)
     peta = {"buat": cmd_buat, "tambah": cmd_tambah, "antrian": cmd_antrian, "riwayat": cmd_riwayat,
             "unggah": cmd_unggah, "jadwal": cmd_jadwal, "naskah": cmd_naskah, "isi-naskah": cmd_isi_naskah,
-            "tambah-naskah": cmd_tambah_naskah, "laporan": cmd_laporan, "login": cmd_login, "cek": cmd_cek,
+            "tambah-naskah": cmd_tambah_naskah, "laporan": cmd_laporan, "judul-channel": cmd_judul_channel, "login": cmd_login, "cek": cmd_cek,
             "otomatis": lambda a: proses.otomatis()}
     if a.cmd not in peta:
         _cetak(BANTUAN)

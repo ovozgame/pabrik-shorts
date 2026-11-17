@@ -92,6 +92,29 @@ def info_channel():
             "video": c["statistics"].get("videoCount"), "penonton": c["statistics"].get("viewCount")}
 
 
+def daftar_upload(maks=200):
+    """Video yang sudah ada di channel (dari playlist uploads), terbaru dulu: [{id, judul, terbit (UTC)}].
+    Ini sumber kebenaran di server cloud, karena riwayat lokal tidak ikut terbawa antar-run."""
+    from datetime import datetime
+
+    yt = _layanan()
+    ch = yt.channels().list(part="contentDetails", mine=True).execute()
+    if not ch.get("items"):
+        return []
+    pl = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    hasil, token = [], None
+    while len(hasil) < maks:
+        j = yt.playlistItems().list(part="snippet,contentDetails", playlistId=pl, maxResults=50, pageToken=token).execute()
+        for it in j.get("items", []):
+            terbit = it["contentDetails"].get("videoPublishedAt") or it["snippet"]["publishedAt"]
+            hasil.append({"id": it["contentDetails"]["videoId"], "judul": it["snippet"]["title"],
+                          "terbit": datetime.fromisoformat(terbit.replace("Z", "+00:00"))})
+        token = j.get("nextPageToken")
+        if not token:
+            break
+    return sorted(hasil, key=lambda x: x["terbit"], reverse=True)
+
+
 def statistik_video(ids):
     if not ids:
         return {}
