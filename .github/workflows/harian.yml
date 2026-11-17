@@ -1,0 +1,64 @@
+name: Harian - buat & upload Short
+
+on:
+  schedule:
+    - cron: "0 11 * * *"   # 18:00 WIB
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "otomatis = buat & upload (maks 1/hari) | uji = render saja, tanpa upload"
+        default: otomatis
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pabrik-shorts
+  cancel-in-progress: false
+
+jobs:
+  produksi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PABRIK_KUNCI: ${{ secrets.PABRIK_KUNCI }}
+      PABRIK_CLOUD: "1"
+      TZ: Asia/Jakarta
+      MODE: ${{ github.event.inputs.mode || 'otomatis' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Pasang pustaka
+        run: pip install -r requirements.txt
+      - name: Cek komponen
+        run: python jalankan.py cek
+      - name: Produksi
+        run: |
+          if [ "$MODE" = "uji" ]; then
+            python jalankan.py buat --tanpa-upload
+          else
+            python jalankan.py otomatis
+          fi
+      - name: Simpan video uji
+        if: env.MODE == 'uji'
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-uji
+          path: hasil/*/video.mp4
+          retention-days: 7
+      - name: Simpan status ke repo
+        if: always() && env.MODE != 'uji'
+        run: |
+          git config user.name "Pabrik Shorts Bot"
+          git config user.email "pabrik-shorts@users.noreply.github.com"
+          git add -A naskah riwayat.json || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Harian $(date +%F): status pabrik"
+            git pull --rebase -q origin main && git push -q origin HEAD:main
+          fi
+      - name: Log
+        if: always()
+        run: tail -n 60 log/*.log || true
