@@ -116,7 +116,10 @@ def _buat(cfg, log, topik, unggah_ya, privasi):
             hasil, kredit = visual.siapkan(list(butuh.values()), cfg, kerja, cadangan=False,
                                            gaya=cfg["gaya_gambar_infografis"])
             peta = {i: p for i, p in zip(butuh, hasil) if p}
-        episode = 1 + sum(1 for r in baca_riwayat() if r.get("gaya") == "infografis")
+        try:  # nomor episode dari jumlah video di channel (sama benar di laptop maupun di server)
+            episode = 1 + len(unggah.daftar_upload())
+        except Exception:
+            episode = 1 + sum(1 for r in baca_riwayat() if r.get("gaya") == "infografis" and r.get("status") == "diunggah")
         log.info(f"Merakit video infografis (episode #{episode:03d})...")
         mp4 = infografis.rakit(data, peta, rentang, kata, wav, durasi, folder / "video.mp4", cfg, episode)
         _cuplik(mp4, folder / "sampul.jpg", min(2.0, durasi / 2))

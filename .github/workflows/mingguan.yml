@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "0 1 * * 1"   # Senin 08:00 WIB
   workflow_dispatch:
+    inputs:
+      kirim:
+        description: "ya = kirim Issue laporan (email) | tidak = uji saja"
+        default: "ya"
 
 permissions:
   contents: write
@@ -18,6 +22,7 @@ jobs:
       PABRIK_CLOUD: "1"
       TZ: Asia/Jakarta
       GH_TOKEN: ${{ github.token }}
+      KIRIM: ${{ github.event.inputs.kirim || 'ya' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,10 +31,15 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Buat laporan
-        run: python jalankan.py laporan --hari 7 > laporan-minggu-ini.md
+        run: |
+          python jalankan.py laporan --hari 7 > laporan-minggu-ini.md
+          printf '\n\ncc @%s\n' "${{ github.repository_owner }}" >> laporan-minggu-ini.md
+          cat laporan-minggu-ini.md
       - name: Kirim sebagai Issue (masuk ke email pemilik repo)
+        if: env.KIRIM == 'ya'
         run: gh issue create --title "Laporan mingguan YouShouldKnowRepublic $(date +%F)" --body-file laporan-minggu-ini.md
       - name: Simpan laporan ke repo
+        if: env.KIRIM == 'ya'
         run: |
           git config user.name "Pabrik Shorts Bot"
           git config user.email "pabrik-shorts@users.noreply.github.com"

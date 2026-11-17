@@ -1,0 +1,97 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Which side is my *fuel door*?",
+    "ikon": "⛽"
+  },
+  "topik": "Fuel gauge arrow for the fuel door",
+  "judul": "The Fuel Gauge Arrow Most Drivers Miss",
+  "hook": "Ever pulled up to the gas pump on the wrong side? Your car has been telling you the answer all along.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "Look at your fuel gauge. Next to the little pump icon, there's often a small arrow or triangle.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "Tip",
+        "ikon": "⛽",
+        "teks": "Look for the *arrow* next to the pump"
+      }
+    },
+    {
+      "teks": "That arrow points to the side of the car where your fuel door is. Left means left, right means right.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "Read the *arrow*",
+        "kiri": {
+          "judul": "Arrow left",
+          "ikon": "⬅",
+          "teks": "Fuel door on the left"
+        },
+        "kanan": {
+          "judul": "Arrow right",
+          "ikon": "➡",
+          "teks": "Fuel door on the right"
+        },
+        "warna_kiri": "biru",
+        "warna_kanan": "kuning"
+      }
+    },
+    {
+      "teks": "Don't trust the side of the hose on the pump icon. On many cars, it doesn't match the fuel door.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "Myth",
+        "teks": "Hose side = *fuel door side*"
+      }
+    },
+    {
+      "teks": "The idea is credited to Ford designer Jim Moylan, which is why some people call it the Moylan arrow.",
+      "visual": {
+        "tipe": "daftar",
+        "judul": "Who came up with it?",
+        "item": [
+          {
+            "ikon": "✏",
+            "teks": "Ford designer Jim Moylan"
+          },
+          {
+            "ikon": "🏷",
+            "teks": "Nicknamed the Moylan arrow"
+          }
+        ]
+      }
+    },
+    {
+      "teks": "Fuel door placement isn't standardized, but this little arrow is now common on newer cars.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "Fact",
+        "ikon": "🚗",
+        "teks": "Doors vary. *The arrow tells you.*"
+      }
+    }
+  ],
+  "penutup": "Rental car? No problem. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "The small arrow next to the pump icon on your fuel gauge points to the side of the car where the fuel door is. The hose on the pump icon is not a reliable clue. The arrow is credited to Ford designer Jim Moylan and is often called the Moylan arrow.",
+  "tag": [
+    "fuel gauge arrow",
+    "gas tank side",
+    "moylan arrow",
+    "car hacks",
+    "driving tips",
+    "car facts",
+    "everyday design"
+  ],
+  "sumber": [
+    {
+      "judul": "Motor1: What that little arrow next to the fuel gauge actually means",
+      "url": "https://www.motor1.com/features/804101/what-fuel-gauge-arrow-means/"
+    },
+    {
+      "judul": "The Drive: The Moylan arrow",
+      "url": "https://www.thedrive.com/news/the-moylan-arrow-is-one-of-fords-best-contributions-to-car-design"
+    }
+  ]
+}

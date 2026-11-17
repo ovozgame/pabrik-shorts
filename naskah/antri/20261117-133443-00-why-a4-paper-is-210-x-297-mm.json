@@ -1,0 +1,123 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Why is A4 such a *weird size*?",
+    "ikon": "📄"
+  },
+  "topik": "Why A4 paper is 210 x 297 mm",
+  "judul": "Why Is A4 Paper Such a Weird Size?",
+  "hook": "A4 paper is 210 by 297 millimeters. That looks random, but it's actually a clever bit of math.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "The secret is the ratio. The long side equals the short side times the square root of two, about 1.414.",
+      "visual": {
+        "tipe": "angka",
+        "angka": "1.414",
+        "satuan": "the magic ratio",
+        "ikon": "📐",
+        "keterangan": "long side divided by short side = *square root of 2*"
+      }
+    },
+    {
+      "teks": "Cut or fold a sheet in half, and both halves keep exactly the same shape. That's why one A3 makes two A4s.",
+      "visual": {
+        "tipe": "langkah",
+        "judul": "Cut it in *half*",
+        "item": [
+          "Start with an A3 sheet",
+          "Cut across the long side",
+          "Two A4 sheets, same shape"
+        ]
+      }
+    },
+    {
+      "teks": "The whole system starts with A0, which has an area of one square meter. A4 is one sixteenth of that.",
+      "visual": {
+        "tipe": "bar",
+        "judul": "Every size is *half* the last",
+        "item": [
+          {
+            "label": "A0",
+            "nilai": 16,
+            "tampil": "1 m²"
+          },
+          {
+            "label": "A1",
+            "nilai": 8,
+            "tampil": "1/2 m²"
+          },
+          {
+            "label": "A2",
+            "nilai": 4,
+            "tampil": "1/4 m²"
+          },
+          {
+            "label": "A3",
+            "nilai": 2,
+            "tampil": "1/8 m²"
+          },
+          {
+            "label": "A4",
+            "nilai": 1,
+            "tampil": "1/16 m²"
+          }
+        ]
+      }
+    },
+    {
+      "teks": "The idea became Germany's DIN 476 standard in 1921, and the world adopted it as ISO 216 in 1975.",
+      "visual": {
+        "tipe": "daftar",
+        "judul": "From Germany to the *world*",
+        "item": [
+          {
+            "ikon": "📜",
+            "teks": "1921: German standard DIN 476"
+          },
+          {
+            "ikon": "🌍",
+            "teks": "1975: adopted as ISO 216"
+          }
+        ]
+      }
+    },
+    {
+      "teks": "Today it's used almost everywhere, except mainly the United States and Canada, which use letter size.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "Almost *everywhere*",
+        "kiri": {
+          "judul": "A4",
+          "ikon": "📄",
+          "teks": "Used in almost every country"
+        },
+        "kanan": {
+          "judul": "Letter",
+          "ikon": "✉",
+          "teks": "Mainly the US and Canada"
+        },
+        "warna_kiri": "mint",
+        "warna_kanan": "koral"
+      }
+    }
+  ],
+  "penutup": "Paper, but make it math. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "A4 paper is 210 x 297 mm because its sides follow the square root of 2. Cut it in half and both halves keep the same shape, and the whole A series starts from A0 with an area of one square meter. The system came from Germany's DIN 476 (1921) and became ISO 216 in 1975.",
+  "tag": [
+    "a4 paper size",
+    "iso 216",
+    "paper sizes explained",
+    "square root of 2",
+    "a4 vs letter",
+    "everyday math",
+    "how things work"
+  ],
+  "sumber": [
+    {
+      "judul": "ISO 216 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ISO_216"
+    }
+  ]
+}
