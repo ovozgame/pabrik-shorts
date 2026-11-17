@@ -47,6 +47,6 @@ def info():
             "$jam = ($t.Triggers | ForEach-Object { ([datetime]$_.StartBoundary).ToString('HH:mm') }) -join ', ';"
             "'jam=' + $jam; 'berikut=' + $i.NextRunTime; 'terakhir=' + $i.LastRunTime; 'hasil=' + $i.LastTaskResult; 'status=' + $t.State"
         )
-    except RuntimeError:
+    except (RuntimeError, OSError):  # OSError: bukan Windows (mis. server cloud), tidak ada PowerShell
         return None
     return dict(b.split("=", 1) for b in out.splitlines() if "=" in b)

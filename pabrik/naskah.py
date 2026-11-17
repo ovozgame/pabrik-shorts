@@ -154,6 +154,8 @@ def _env_bersih():
 
 
 def claude_siap():
+    if os.environ.get("PABRIK_CLOUD"):  # di routine cloud, Claude sendiri yang menulis naskah
+        return False
     exe = claude_exe()
     if not exe:
         return False
