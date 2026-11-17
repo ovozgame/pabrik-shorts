@@ -2,7 +2,7 @@ name: Mingguan - laporan channel
 
 on:
   schedule:
-    - cron: "0 1 * * 1"   # Senin 08:00 WIB
+    - cron: "23 1 * * 1"  # Senin 08:23 WIB
   workflow_dispatch:
     inputs:
       kirim:

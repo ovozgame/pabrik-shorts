@@ -2,7 +2,8 @@ name: Harian - buat & upload Short
 
 on:
   schedule:
-    - cron: "0 11 * * *"   # 18:00 WIB
+    - cron: "17 11 * * *"  # 18:17 WIB (menit tidak bulat: jadwal tepat di awal jam sering dilewati GitHub)
+    - cron: "43 13 * * *"  # 20:43 WIB cadangan; dilewati otomatis kalau hari itu sudah ada video
   workflow_dispatch:
     inputs:
       mode:
