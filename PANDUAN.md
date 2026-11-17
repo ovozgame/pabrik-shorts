@@ -5,16 +5,19 @@ Mesin otomatis untuk channel YouTube **YouShouldKnowRepublic** (@YouShouldKnowRe
 Tidak memakai LLM lokal Anda (Ollama/Voz.AI).
 
 ```
- 09:00  Tugas Claude terjadwal (aplikasi Claude)  -> riset topik, cek fakta, tulis naskah, jaga stok bank >= 5
- 18:00  Tugas Windows \PabrikShorts\Otomatis       -> ambil 1 naskah dari bank:
-          suara narasi (Edge TTS en-US-BrianNeural)
-          -> 0-2 gambar produk (ComfyUI, Juggernaut XL Lightning)
-          -> video infografis 1080x1920 (gaya blueprint: kartu, angka, daftar, perbandingan, langkah, batang)
-          -> upload ke YouTube (API resmi) + label konten sintetis
+ 18:00 WIB  GitHub Actions (server GitHub, laptop boleh mati)  -> ambil 1 naskah dari bank di repo ovozgame/pabrik-shorts:
+              suara narasi (Edge TTS en-US-BrianNeural) -> video infografis 1080x1920 -> upload ke YouTube
+ Senin 08:00 WIB  GitHub Actions                             -> laporan mingguan dikirim sebagai Issue (masuk email)
+ 09:00      Tugas Claude (aplikasi Claude, saat laptop menyala) -> riset & cek fakta, tulis naskah, stok bank >= 10, push ke GitHub
+ 21:00      Tugas Windows (cadangan)                          -> kalau hari itu belum ada video, laptop yang membuat & mengunggah
 ```
 
-Stok bank adalah cadangan: kalau aplikasi Claude tertutup beberapa hari, upload jam 18:00 tetap jalan selama stok ada.
-Laptop harus menyala dan Anda login Windows. Jadwal yang terlewat dijalankan begitu laptop menyala.
+Jadi upload harian tetap jalan walau laptop mati, selama stok naskah di bank masih ada (±10 hari). Riset naskah baru
+terjadi saat laptop dan aplikasi Claude menyala. Semua pengecekan "sudah tayang hari ini" dan nomor episode diambil
+langsung dari channel YouTube, jadi server dan laptop tidak pernah upload dobel.
+
+Menjalankan manual di server: GitHub → repo `pabrik-shorts` → Actions → "Harian - buat & upload Short" → Run workflow
+(`mode: uji` = render saja, hasil video bisa diunduh di bagian Artifacts).
 
 ## Cara memberi perintah
 Cukup bilang ke Claude di chat, misalnya:
