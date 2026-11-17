@@ -1,0 +1,44 @@
+{
+  "topik": "Gurita",
+  "judul": "Gurita Punya 3 Jantung dan Darah Biru",
+  "hook": "Hewan ini punya tiga jantung, darah berwarna biru, dan sebagian besar sarafnya ada di lengan.",
+  "gambar_hook": "an octopus gliding over a colorful coral reef with tentacles spread, sunbeams through clear blue water, cinematic underwater shot",
+  "segmen": [
+    {
+      "teks": "Namanya gurita. Dua jantungnya memompa darah melewati insang, sementara jantung ketiga mengalirkan darah ke seluruh tubuh.",
+      "gambar": "octopus resting on a rock on the sea floor, detailed skin texture, soft blue underwater light"
+    },
+    {
+      "teks": "Darahnya kebiruan karena mengandung hemosianin, protein kaya tembaga, bukan zat besi seperti darah kita.",
+      "gambar": "macro close-up of octopus skin with bluish tones and tiny patterns, underwater, highly detailed"
+    },
+    {
+      "teks": "Gurita punya lebih dari lima ratus juta neuron, kira-kira sebanyak anjing. Dua pertiganya berada di lengan, bukan di kepala.",
+      "gambar": "octopus tentacle with suction cups curling around a seashell, macro underwater photography"
+    },
+    {
+      "teks": "Ia juga jago menyamar. Sel khusus di kulitnya bisa mengubah warna dalam sekejap untuk berbaur dengan sekitarnya.",
+      "gambar": "camouflaged octopus blending perfectly into colorful coral and rocks on the sea floor"
+    },
+    {
+      "teks": "Kalau terancam, gurita menyemprotkan tinta hitam untuk mengecoh pemangsa, lalu kabur secepatnya.",
+      "gambar": "octopus releasing a cloud of dark ink underwater while jetting away, dramatic motion"
+    }
+  ],
+  "penutup": "Benar-benar seperti alien dari laut. Follow untuk fakta unik lainnya!",
+  "deskripsi": "Gurita punya tiga jantung, darah kebiruan, dan lebih dari 500 juta neuron yang sebagian besar ada di lengannya. Ini fakta unik hewan paling cerdas di laut.",
+  "tag": [
+    "gurita",
+    "fakta hewan",
+    "hewan laut",
+    "octopus",
+    "biologi",
+    "fakta unik hewan"
+  ],
+  "sumber": [
+    {
+      "judul": "Octopus - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Octopus"
+    }
+  ]
+}

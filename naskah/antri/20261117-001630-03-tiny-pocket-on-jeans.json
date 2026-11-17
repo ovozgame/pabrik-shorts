@@ -1,0 +1,108 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "What is this *tiny pocket* for?",
+    "ikon": "👖",
+    "gambar": "close-up of the small coin pocket on the front of blue denim jeans with copper rivets, studio product photo"
+  },
+  "topik": "Tiny pocket on jeans",
+  "judul": "What's the Tiny Pocket on Your Jeans For?",
+  "hook": "That tiny pocket inside the front pocket of your jeans was never meant for coins.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "Levi Strauss and Company calls it the watch pocket. It was made to keep a pocket watch snug and safe during hard work.",
+      "visual": {
+        "tipe": "foto",
+        "judul": "Its real name: the *watch pocket*",
+        "ikon": "⌚",
+        "gambar": "an antique gold pocket watch resting on folded blue denim, studio product photo",
+        "label": [
+          "pocket watch",
+          "workwear"
+        ]
+      }
+    },
+    {
+      "teks": "Early jeans were tough work pants, and a watch dangling loose could easily get damaged on the job.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "Fact",
+        "ikon": "⌚",
+        "teks": "A loose watch could get *damaged* at work"
+      }
+    },
+    {
+      "teks": "The company's historian says the pocket already appears on the oldest pair in its archive, from 1879.",
+      "visual": {
+        "tipe": "angka",
+        "angka": "1879",
+        "satuan": "oldest pair in the archive",
+        "ikon": "📜",
+        "keterangan": "and it already has the *watch pocket*"
+      }
+    },
+    {
+      "teks": "Those jeans also had copper rivets, patented by Jacob Davis and Levi Strauss in 1873, to strengthen the stress points.",
+      "visual": {
+        "tipe": "daftar",
+        "judul": "Small details, *real reasons*",
+        "item": [
+          {
+            "ikon": "🔩",
+            "teks": "Copper rivets reinforce stress points"
+          },
+          {
+            "ikon": "📜",
+            "teks": "Rivet patent granted in 1873"
+          },
+          {
+            "ikon": "👖",
+            "teks": "Watch pocket kept for heritage"
+          }
+        ]
+      }
+    },
+    {
+      "teks": "Pocket watches are long gone, but Levi's keeps the pocket to preserve its original design.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "Then vs now",
+        "kiri": {
+          "judul": "Then",
+          "ikon": "⌚",
+          "teks": "Pocket watch holder"
+        },
+        "kanan": {
+          "judul": "Now",
+          "ikon": "🔑",
+          "teks": "Coins, keys, tickets"
+        },
+        "warna_kiri": "kuning",
+        "warna_kanan": "biru"
+      }
+    }
+  ],
+  "penutup": "Small pocket, big history. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "The tiny pocket on jeans is the watch pocket. Levi Strauss & Co. says it was made to protect pocket watches during hard work, and it already appears on the oldest pair in the company archive from 1879. The company keeps it to preserve the original design.",
+  "tag": [
+    "jeans tiny pocket",
+    "watch pocket",
+    "levis history",
+    "denim facts",
+    "fashion history",
+    "everyday design",
+    "how things work"
+  ],
+  "sumber": [
+    {
+      "judul": "Jeans - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jeans"
+    },
+    {
+      "judul": "Totum: Levi's reveals original use for the tiny pocket on your jeans",
+      "url": "https://totum.com/news/levis-reveals-original-use-for-the-tiny-pocket-on-your-jeans"
+    }
+  ]
+}

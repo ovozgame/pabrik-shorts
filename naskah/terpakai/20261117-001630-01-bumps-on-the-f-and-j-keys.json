@@ -1,0 +1,83 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Why do *F* and *J* have bumps?",
+    "ikon": "⌨"
+  },
+  "topik": "Bumps on the F and J keys",
+  "judul": "Why Do the F and J Keys Have Bumps?",
+  "hook": "Run your fingers over your keyboard. Feel those tiny bumps on F and J? They're a secret map.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "F and J sit on the home row, the middle row of letters where your fingers rest when you touch type.",
+      "visual": {
+        "tipe": "daftar",
+        "judul": "The *home row*",
+        "item": [
+          {
+            "ikon": "🖐",
+            "teks": "Left hand rests on A S D F"
+          },
+          {
+            "ikon": "🖐",
+            "teks": "Right hand rests on J K L ;"
+          }
+        ]
+      }
+    },
+    {
+      "teks": "Your index fingers belong on F and J. The bumps let you find them by touch, without ever looking down.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "Tip",
+        "ikon": "👆",
+        "teks": "Feel the bump, *don't look down*"
+      }
+    },
+    {
+      "teks": "From there, every other key is just a short reach away, which is how fast typists keep their eyes on the screen.",
+      "visual": {
+        "tipe": "langkah",
+        "judul": "How *touch typing* works",
+        "item": [
+          "Find F and J by feel",
+          "Every key is a short reach away",
+          "Your eyes stay on the screen"
+        ]
+      }
+    },
+    {
+      "teks": "The number pad uses the same trick. The five key usually has its own bump, right under your middle finger.",
+      "visual": {
+        "tipe": "angka",
+        "angka": "5",
+        "satuan": "on the number pad",
+        "ikon": "🔢",
+        "keterangan": "has its own bump for your *middle finger*"
+      }
+    }
+  ],
+  "penutup": "Now you'll feel them every time you type. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "The small bumps on the F and J keys mark the home row, so touch typists can place their index fingers without looking. The 5 key on the number pad often has the same kind of marker for the middle finger.",
+  "tag": [
+    "keyboard bumps",
+    "f and j keys",
+    "touch typing",
+    "home row",
+    "keyboard facts",
+    "everyday design",
+    "how things work"
+  ],
+  "sumber": [
+    {
+      "judul": "Touch typing - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Touch_typing"
+    },
+    {
+      "judul": "Numeric keypad - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Numeric_keypad"
+    }
+  ]
+}

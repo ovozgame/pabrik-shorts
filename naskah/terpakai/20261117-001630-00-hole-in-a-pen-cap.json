@@ -1,0 +1,107 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Why do pen caps have a *hole*?",
+    "ikon": "🖊",
+    "gambar": "a single blue plastic ballpoint pen cap with a small hole at its tip, macro close-up, centered"
+  },
+  "topik": "Hole in a pen cap",
+  "judul": "Why Do Pen Caps Have a Hole?",
+  "hook": "That tiny hole at the top of your pen cap isn't decoration. It's there to save lives.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "Pen caps are small, and people chew on them, so they can be accidentally swallowed or inhaled, especially by kids.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "Warning",
+        "ikon": "⚠",
+        "teks": "Pen caps can be *swallowed* or *inhaled* by accident"
+      }
+    },
+    {
+      "teks": "That's why the international standard ISO 11540 says a cap must let at least eight liters of air through every minute.",
+      "visual": {
+        "tipe": "angka",
+        "angka": "8",
+        "satuan": "liters per minute",
+        "ikon": "💨",
+        "keterangan": "minimum airflow through a pen cap under *ISO 11540*"
+      }
+    },
+    {
+      "teks": "If a cap gets stuck in someone's airway, the hole keeps a little air flowing, buying precious time for help.",
+      "visual": {
+        "tipe": "langkah",
+        "judul": "If a cap is *swallowed*",
+        "item": [
+          "The cap gets stuck in the airway",
+          "Air still flows through the hole",
+          "There's time to get help"
+        ]
+      }
+    },
+    {
+      "teks": "The other way to pass the standard is a cap wider than sixteen millimeters, which is simply too big to swallow.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "Two ways to pass the test",
+        "kiri": {
+          "judul": "Vented",
+          "ikon": "🕳",
+          "teks": "At least 8 liters of air per minute"
+        },
+        "kanan": {
+          "judul": "Wider than 16 mm",
+          "ikon": "📏",
+          "teks": "Too big to swallow"
+        },
+        "warna_kiri": "mint",
+        "warna_kanan": "biru"
+      }
+    },
+    {
+      "teks": "The second hole, on the barrel, does a different job. It equalizes air pressure, so ink flows smoothly and doesn't leak.",
+      "visual": {
+        "tipe": "daftar",
+        "judul": "The hole in the *barrel*",
+        "item": [
+          {
+            "ikon": "⚖",
+            "teks": "Equalizes pressure inside and out"
+          },
+          {
+            "ikon": "🖋",
+            "teks": "Pushes ink toward the tip"
+          },
+          {
+            "ikon": "💧",
+            "teks": "Stops the ink from leaking"
+          }
+        ]
+      }
+    }
+  ],
+  "penutup": "So never block that hole. Follow You Should Know Republic for the next tiny thing.",
+  "deskripsi": "The tiny hole in a pen cap is a safety feature: if the cap is swallowed or inhaled, air can still pass through. The ISO 11540 standard requires at least 8 liters of air per minute, or a cap wider than 16 mm. The hole in the barrel does a different job, equalizing pressure so ink flows without leaking.",
+  "tag": [
+    "pen cap hole",
+    "why do pen caps have holes",
+    "iso 11540",
+    "bic pen",
+    "everyday design",
+    "safety design",
+    "how things work"
+  ],
+  "sumber": [
+    {
+      "judul": "Mental Floss: The surprising reason why pen caps have tiny holes",
+      "url": "https://www.mentalfloss.com/article/545682/surprising-reason-why-pen-caps-have-tiny-holes-top"
+    },
+    {
+      "judul": "Make Tech Easier: Why BIC Cristal caps have a hole (ISO 11540)",
+      "url": "https://maketecheasier.com/bic-cristal-cap-hole-iso-11540/"
+    }
+  ]
+}

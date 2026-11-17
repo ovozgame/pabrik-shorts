@@ -1,0 +1,49 @@
+{
+  "topik": "Candi Borobudur",
+  "judul": "Borobudur Pernah Hilang Tertimbun Abu dan Hutan",
+  "hook": "Candi Buddha terbesar di dunia pernah tersembunyi selama berabad-abad di bawah abu gunung dan hutan.",
+  "gambar_hook": "ancient Buddhist stone temple on a hill at sunrise, mist over green hills and a volcano in the background, aerial view",
+  "segmen": [
+    {
+      "teks": "Candi Borobudur dibangun lebih dari seribu tahun lalu, pada masa Wangsa Syailendra di Jawa Tengah.",
+      "gambar": "massive terraced stone temple surrounded by palm trees and morning fog, Central Java, golden light"
+    },
+    {
+      "teks": "Batu-batunya dipotong, diangkut, lalu disusun tanpa semen atau perekat sama sekali.",
+      "gambar": "close-up of ancient interlocking grey andesite stone blocks of a temple wall, moss, soft side light"
+    },
+    {
+      "teks": "Candi ini dihiasi 2.672 panel relief, dan awalnya memiliki 504 arca Buddha.",
+      "gambar": "long corridor of ancient carved stone relief panels on a temple gallery, warm raking light"
+    },
+    {
+      "teks": "Setelah lama ditinggalkan, candi ini tertimbun abu vulkanik dan tertutup hutan lebat.",
+      "gambar": "ancient stone temple overgrown with jungle trees and vines, mysterious fog, abandoned atmosphere"
+    },
+    {
+      "teks": "Dunia baru ramai mengenalnya lagi pada tahun 1814, setelah Thomas Stamford Raffles mendengar kabar tentang candi ini.",
+      "gambar": "old explorer lanterns and a rolled map in front of a jungle covered stone ruin, 19th century mood, no people"
+    },
+    {
+      "teks": "Sejak 1991, Borobudur menjadi Situs Warisan Dunia UNESCO, dan masih berdiri megah sampai sekarang.",
+      "gambar": "rows of bell-shaped perforated stone stupas on the top terrace of a temple at golden hour, volcano in distance"
+    }
+  ],
+  "penutup": "Kamu sudah pernah ke sana? Follow untuk fakta unik lainnya!",
+  "deskripsi": "Borobudur adalah candi Buddha terbesar di dunia. Candi ini dibangun tanpa semen, memiliki 2.672 panel relief, dan sempat tersembunyi di bawah abu vulkanik dan hutan selama berabad-abad.",
+  "tag": [
+    "borobudur",
+    "candi borobudur",
+    "sejarah indonesia",
+    "warisan dunia",
+    "magelang",
+    "fakta sejarah",
+    "wisata indonesia"
+  ],
+  "sumber": [
+    {
+      "judul": "Borobudur - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Borobudur"
+    }
+  ]
+}

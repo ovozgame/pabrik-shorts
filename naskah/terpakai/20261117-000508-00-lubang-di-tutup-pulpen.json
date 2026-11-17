@@ -1,0 +1,107 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Kenapa tutup pulpen ada *lubangnya*?",
+    "ikon": "🖊",
+    "gambar": "a single blue plastic ballpoint pen cap with a small hole at its tip, macro close-up, centered"
+  },
+  "topik": "Lubang di tutup pulpen",
+  "judul": "Kenapa Tutup Pulpen Ada Lubangnya?",
+  "hook": "Lubang kecil di ujung tutup pulpen itu bukan hiasan. Fungsinya bisa menyelamatkan nyawa.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "Tutup pulpen itu kecil dan sering digigit, jadi bisa tak sengaja tertelan atau terhirup, terutama oleh anak-anak.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "Awas",
+        "ikon": "⚠",
+        "teks": "Tutup pulpen bisa *tertelan* atau *terhirup* tanpa sengaja"
+      }
+    },
+    {
+      "teks": "Karena itu ada standar internasional ISO 11540. Tutupnya harus tetap bisa dilewati udara, minimal 8 liter per menit.",
+      "visual": {
+        "tipe": "angka",
+        "angka": "8",
+        "satuan": "liter per menit",
+        "ikon": "💨",
+        "keterangan": "aliran udara minimal yang harus bisa lewat tutup pulpen menurut *ISO 11540*"
+      }
+    },
+    {
+      "teks": "Kalau tutup sampai tersangkut di saluran napas, lubang itu memberi celah supaya udara masih bisa lewat.",
+      "visual": {
+        "tipe": "langkah",
+        "judul": "Kalau tutup *tertelan*",
+        "item": [
+          "Tutup tersangkut di saluran napas",
+          "Udara tetap mengalir lewat lubang",
+          "Masih ada waktu untuk ditolong"
+        ]
+      }
+    },
+    {
+      "teks": "Cara lain yang diizinkan, tutup dibuat lebih lebar dari 16 milimeter, supaya terlalu besar untuk ditelan.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "Dua cara lolos standar",
+        "kiri": {
+          "judul": "Berlubang",
+          "ikon": "🕳",
+          "teks": "Udara tetap lewat, minimal 8 liter per menit"
+        },
+        "kanan": {
+          "judul": "Lebar > 16 mm",
+          "ikon": "📏",
+          "teks": "Terlalu besar untuk ditelan"
+        },
+        "warna_kiri": "mint",
+        "warna_kanan": "biru"
+      }
+    },
+    {
+      "teks": "Ada juga lubang kedua di batang pulpen. Fungsinya beda, yaitu menyamakan tekanan udara supaya tinta lancar dan tidak bocor.",
+      "visual": {
+        "tipe": "daftar",
+        "judul": "Lubang kedua di *batang* pulpen",
+        "item": [
+          {
+            "ikon": "⚖",
+            "teks": "Menyamakan tekanan udara di dalam dan di luar"
+          },
+          {
+            "ikon": "🖋",
+            "teks": "Mendorong tinta ke ujung pulpen"
+          },
+          {
+            "ikon": "💧",
+            "teks": "Mencegah tinta bocor"
+          }
+        ]
+      }
+    }
+  ],
+  "penutup": "Jadi, jangan tutup lubangnya, ya. Follow You Should Know Republic untuk hal kecil berikutnya.",
+  "deskripsi": "Lubang kecil di ujung tutup pulpen ternyata fitur keselamatan: kalau tutupnya tertelan atau terhirup, udara masih bisa lewat. Standar ISO 11540 mensyaratkan aliran udara minimal 8 liter per menit, atau tutup dibuat lebih lebar dari 16 mm. Lubang di batang pulpen punya fungsi lain: menyamakan tekanan supaya tinta lancar dan tidak bocor.",
+  "tag": [
+    "tutup pulpen",
+    "lubang tutup pulpen",
+    "pulpen",
+    "iso 11540",
+    "fakta sehari-hari",
+    "keselamatan anak",
+    "kenapa"
+  ],
+  "sumber": [
+    {
+      "judul": "Mental Floss - The surprising reason why pen caps have tiny holes",
+      "url": "https://www.mentalfloss.com/article/545682/surprising-reason-why-pen-caps-have-tiny-holes-top"
+    },
+    {
+      "judul": "Make Tech Easier - Why BIC Cristal caps have a hole (ISO 11540)",
+      "url": "https://maketecheasier.com/bic-cristal-cap-hole-iso-11540/"
+    }
+  ]
+}

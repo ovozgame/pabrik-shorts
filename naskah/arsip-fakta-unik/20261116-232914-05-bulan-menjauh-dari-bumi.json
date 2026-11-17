@@ -1,0 +1,49 @@
+{
+  "topik": "Bulan menjauh dari Bumi",
+  "judul": "Bulan Menjauh dari Bumi Setiap Tahun",
+  "hook": "Setiap tahun, Bulan diam-diam menjauh dari Bumi.",
+  "gambar_hook": "the Moon rising over Earth's curved horizon seen from space, detailed lunar surface, deep black space, cinematic",
+  "segmen": [
+    {
+      "teks": "Jaraknya bertambah sekitar 3,8 sentimeter per tahun. Kira-kira secepat kuku jarimu tumbuh.",
+      "gambar": "huge full moon over a quiet ocean at night, silver reflection on the water, long exposure"
+    },
+    {
+      "teks": "Angka itu diukur dengan menembakkan laser ke cermin pemantul yang dipasang di Bulan sejak misi Apollo.",
+      "gambar": "a bright green laser beam shooting from an observatory telescope dome toward the moon at night, starry sky"
+    },
+    {
+      "teks": "Penyebabnya gaya pasang surut. Tarikan Bulan memperlambat putaran Bumi, dan energinya mendorong Bulan sedikit demi sedikit menjauh.",
+      "gambar": "ocean tide waves rolling onto a rocky shore under a bright full moon, long exposure, moody blue"
+    },
+    {
+      "teks": "Artinya, hari di Bumi pelan-pelan makin panjang. Sekitar 620 juta tahun lalu, satu hari hanya sekitar 22 jam.",
+      "gambar": "primordial Earth landscape with shallow seas and a very large moon in a dusky sky, ancient world"
+    },
+    {
+      "teks": "Gaya pasang surut juga membuat kita selalu melihat sisi Bulan yang sama dari Bumi.",
+      "gambar": "near side of the full moon in extreme detail, craters and dark maria, black background"
+    }
+  ],
+  "penutup": "Nikmati Bulan malam ini, ia tak akan selamanya sedekat ini. Follow untuk fakta unik lainnya!",
+  "deskripsi": "Bulan menjauh dari Bumi sekitar 3,8 cm per tahun, diukur dengan laser yang dipantulkan cermin peninggalan misi Apollo. Akibatnya, hari di Bumi pelan-pelan makin panjang.",
+  "tag": [
+    "bulan",
+    "astronomi",
+    "luar angkasa",
+    "fakta sains",
+    "bumi",
+    "apollo",
+    "fakta unik"
+  ],
+  "sumber": [
+    {
+      "judul": "Lunar Laser Ranging experiments - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiments"
+    },
+    {
+      "judul": "Tidal acceleration - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tidal_acceleration"
+    }
+  ]
+}

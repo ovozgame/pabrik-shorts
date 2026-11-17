@@ -1,0 +1,111 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Why do windshields have *black dots*?",
+    "ikon": "🚗",
+    "gambar": "close-up product photo of the corner of a car windshield showing a black ceramic border fading into small black dots, clean studio lighting, no text"
+  },
+  "topik": "Black dots on car windshields",
+  "judul": "Why Do Windshields Have Black Dots?",
+  "hook": "Those black dots around your windshield aren't decoration. They're doing three jobs at once.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "That black border is called a frit: ceramic enamel paint baked into the glass, so you can't scrape it off.",
+      "visual": {
+        "tipe": "foto",
+        "judul": "The *frit* band",
+        "label": "Baked-in enamel",
+        "ikon": "🔥"
+      }
+    },
+    {
+      "teks": "Your windshield is held in by urethane glue, and UV light weakens it. The frit works like built-in sunscreen.",
+      "visual": {
+        "tipe": "langkah",
+        "judul": "Why the glue needs *shade*",
+        "item": [
+          "Sunlight hits the edge",
+          "UV weakens urethane glue",
+          "Frit blocks the UV"
+        ]
+      }
+    },
+    {
+      "teks": "Its rough baked surface also gives the glue a better grip, and it hides the messy glue line from outside.",
+      "visual": {
+        "tipe": "daftar",
+        "judul": "Three *jobs*",
+        "item": [
+          {
+            "ikon": "🛡",
+            "teks": "Blocks UV from the glue"
+          },
+          {
+            "ikon": "✋",
+            "teks": "Gives the glue a grip"
+          },
+          {
+            "ikon": "🙈",
+            "teks": "Hides the glue line"
+          }
+        ]
+      }
+    },
+    {
+      "teks": "So why dots? When the glass is bent in a hot oven, black enamel heats faster than clear glass.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "In the bending *oven*",
+        "kiri": {
+          "judul": "Black enamel",
+          "teks": "Heats up faster",
+          "ikon": "🔥"
+        },
+        "kanan": {
+          "judul": "Clear glass",
+          "teks": "Heats up slower",
+          "ikon": "💧"
+        },
+        "warna_kiri": "koral",
+        "warna_kanan": "biru"
+      }
+    },
+    {
+      "teks": "Fading dots spread that heat more evenly, which helps reduce optical distortion along the edge.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "FACT",
+        "teks": "Fading dots = *smoother heat*, less distortion",
+        "ikon": "⚫"
+      }
+    }
+  ],
+  "penutup": "Tiny dots, serious engineering. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "The black band and dots around your windshield are called a frit: ceramic enamel baked into the glass. It shields the urethane adhesive from UV light, gives it a better grip, hides the glue line, and its fading dot pattern helps even out heat when the glass is bent, reducing distortion.",
+  "tag": [
+    "windshield",
+    "frit",
+    "car facts",
+    "black dots",
+    "auto glass",
+    "engineering",
+    "you should know",
+    "shorts"
+  ],
+  "sumber": [
+    {
+      "judul": "Mental Floss - The reason for the tiny black dots on your car windshield",
+      "url": "https://www.mentalfloss.com/transportation/cars-trucks/reason-for-tiny-black-dots-car-windshield"
+    },
+    {
+      "judul": "SlashGear - What are the black dots on car windows & windshields for?",
+      "url": "https://www.slashgear.com/1909533/little-black-dots-car-windows-windshield-purpose-explained-what-used-for/"
+    },
+    {
+      "judul": "Wikipedia - Frit",
+      "url": "https://en.wikipedia.org/wiki/Frit"
+    }
+  ]
+}

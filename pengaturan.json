@@ -1,0 +1,59 @@
+{
+  "tema_channel": "\"useless\" education about tiny everyday things (objects, habits, symbols, designs, codes, labels) that turn out to have a detailed reason, explained as infographics",
+  "gaya_video": "infografis",
+  "bahasa_video": "en",
+  "channel": {
+    "nama": "YouShouldKnowRepublic",
+    "slogan": "Tiny things. Real reasons.",
+    "ajakan": "for the next tiny thing",
+    "ikon_penutup": "💡"
+  },
+  "durasi_target_detik": 45,
+  "suara": "en-US-BrianNeural",
+  "suara_cadangan": "en-US-ChristopherNeural",
+  "kecepatan_suara": "+6%",
+  "gaya_gambar": "cinematic photo, dramatic lighting, rich colors, highly detailed, sharp focus, vertical composition",
+  "gaya_gambar_infografis": "clean studio product photo, single object centered, plain light grey seamless background, soft shadow, sharp focus, high detail",
+  "negatif_gambar": "lowres, blurry, deformed, bad anatomy, extra fingers, extra limbs, watermark, text, letters, logo, caption, jpeg artifacts",
+  "volume_musik": 0.1,
+  "isi_ulang_naskah": {
+    "jika_sisa_kurang_dari": 3,
+    "jumlah": 8
+  },
+  "comfyui": {
+    "url_utama": "http://127.0.0.1:8188",
+    "folder": "E:\\AI\\ComfyUI",
+    "nyalakan_otomatis": true,
+    "port_sendiri": 8189,
+    "model": "Juggernaut_RunDiffusionPhoto2_Lightning_4Steps.safetensors",
+    "steps": 6,
+    "cfg": 1.8,
+    "sampler": "euler",
+    "scheduler": "sgm_uniform",
+    "lebar": 768,
+    "tinggi": 1344
+  },
+  "pexels_api_key": "",
+  "youtube": {
+    "privasi": "public",
+    "kategori": "27",
+    "bahasa": "en",
+    "untuk_anak": false,
+    "konten_sintetis": true,
+    "tagar": [
+      "shorts",
+      "YouShouldKnow",
+      "DidYouKnow"
+    ],
+    "tag_dasar": [
+      "you should know republic",
+      "everyday facts",
+      "did you know",
+      "fun facts",
+      "infographic"
+    ]
+  },
+  "jadwal": [
+    "18:00"
+  ]
+}

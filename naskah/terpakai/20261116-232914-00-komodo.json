@@ -1,0 +1,45 @@
+{
+  "topik": "Komodo",
+  "judul": "Komodo: Kadal Raksasa yang Bisa Bertelur Tanpa Kawin",
+  "hook": "Kadal terbesar di dunia hanya hidup liar di Indonesia, dan kemampuannya bikin geleng-geleng kepala.",
+  "gambar_hook": "a giant Komodo dragon standing on a rocky hill above a turquoise bay, low angle, golden hour, cinematic wide shot",
+  "segmen": [
+    {
+      "teks": "Namanya komodo. Panjangnya bisa sampai tiga meter, dan di alam liar beratnya biasanya sekitar tujuh puluh kilogram.",
+      "gambar": "close-up of a huge Komodo dragon walking on dry savanna grass, forked tongue out, warm sunlight, shallow depth of field"
+    },
+    {
+      "teks": "Komodo hanya ditemukan di beberapa pulau di Nusa Tenggara Timur, seperti Pulau Komodo, Rinca, dan Flores.",
+      "gambar": "aerial view of rugged green and brown islands surrounded by turquoise sea, Komodo National Park landscape, Indonesia"
+    },
+    {
+      "teks": "Dulu orang mengira gigitannya mematikan karena bakteri. Ternyata, komodo punya bisa, dan air liurnya membuat darah mangsa sulit membeku.",
+      "gambar": "extreme close-up of a Komodo dragon open mouth with serrated teeth and saliva, dark moody background, dramatic light"
+    },
+    {
+      "teks": "Sekali makan, komodo sanggup melahap hingga delapan puluh persen dari berat tubuhnya sendiri.",
+      "gambar": "a heavy Komodo dragon resting in the shade on dusty ground after a big meal, swollen belly, warm afternoon light"
+    },
+    {
+      "teks": "Yang paling aneh, komodo betina di kebun binatang di Inggris pernah bertelur dan menetas tanpa pernah kawin dengan pejantan.",
+      "gambar": "macro shot of a baby Komodo dragon hatching from a leathery egg in sand, soft natural light"
+    }
+  ],
+  "penutup": "Hewan purba ini cuma ada di negeri kita. Follow untuk fakta unik lainnya!",
+  "deskripsi": "Komodo adalah kadal terbesar di dunia dan hanya hidup liar di Nusa Tenggara Timur. Dari bisa di gigitannya sampai kemampuan bertelur tanpa kawin, ini fakta-fakta uniknya.",
+  "tag": [
+    "komodo",
+    "varanus komodoensis",
+    "hewan indonesia",
+    "pulau komodo",
+    "fakta hewan",
+    "nusa tenggara timur",
+    "kadal terbesar"
+  ],
+  "sumber": [
+    {
+      "judul": "Komodo dragon - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Komodo_dragon"
+    }
+  ]
+}

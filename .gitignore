@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+hasil/
+kerja/
+log/
+musik/
+rahasia/token.json
+rahasia/client_secret.json
+laporan/snapshot.json

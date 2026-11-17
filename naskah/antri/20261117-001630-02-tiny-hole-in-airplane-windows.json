@@ -1,0 +1,94 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Why is there a *hole* in this window?",
+    "ikon": "✈",
+    "gambar": "an airplane passenger window seen from inside the cabin, clouds and blue sky outside, soft daylight, close-up"
+  },
+  "topik": "Tiny hole in airplane windows",
+  "judul": "Why Airplane Windows Have a Tiny Hole",
+  "hook": "Next time you fly, look at the bottom of your window. There's a tiny hole, and it's there on purpose.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "Airliner windows aren't a single sheet. They're built from layered panes, with small gaps of air in between.",
+      "visual": {
+        "tipe": "daftar",
+        "judul": "A window in *layers*",
+        "item": [
+          {
+            "ikon": "🌤",
+            "teks": "Outer pane faces the sky"
+          },
+          {
+            "ikon": "🕳",
+            "teks": "Middle pane has the tiny hole"
+          },
+          {
+            "ikon": "🛡",
+            "teks": "Inner pane guards against scratches"
+          }
+        ]
+      }
+    },
+    {
+      "teks": "That little breather hole lets the air pressure even out, so it isn't pushing on every pane at once.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "Fact",
+        "ikon": "💨",
+        "teks": "The hole *balances pressure* between the panes"
+      }
+    },
+    {
+      "teks": "That way, the outer pane carries most of the pressure, while the middle pane stays in reserve as a backup.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "Who takes the load?",
+        "kiri": {
+          "judul": "Outer pane",
+          "ikon": "💪",
+          "teks": "Carries most of the pressure"
+        },
+        "kanan": {
+          "judul": "Middle pane",
+          "ikon": "🔒",
+          "teks": "Kept in reserve as a backup"
+        },
+        "warna_kiri": "kuning",
+        "warna_kanan": "mint"
+      }
+    },
+    {
+      "teks": "It also lets moisture escape from the gap, which helps keep your window from fogging up or frosting over.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "Bonus",
+        "ikon": "💧",
+        "teks": "Less trapped moisture, *less fog and frost*"
+      }
+    }
+  ],
+  "penutup": "So it's not a crack. It's engineering. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "That tiny hole at the bottom of an airplane window is a breather hole. It balances pressure between the panes so the outer pane carries the load and the middle pane stays as a backup, and it lets moisture escape so the window doesn't fog up or frost over.",
+  "tag": [
+    "airplane window hole",
+    "airplane facts",
+    "aviation",
+    "breather hole",
+    "why airplane windows",
+    "everyday engineering",
+    "how things work"
+  ],
+  "sumber": [
+    {
+      "judul": "Time / Travel + Leisure: The tiny hole in airplane windows",
+      "url": "https://time.com/4725944/tiny-hole-airplane-windows-travel"
+    },
+    {
+      "judul": "Business Insider: Why airplane windows have tiny holes",
+      "url": "https://www.businessinsider.in/Why-airplane-windows-have-tiny-holes/articleshow/62060678.cms"
+    }
+  ]
+}
