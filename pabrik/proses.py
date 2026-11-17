@@ -181,6 +181,23 @@ def unggah_entri(meta, cfg, log, privasi=None):
     return meta
 
 
+def _tarik_git(log):
+    """Ambil naskah terbaru dari GitHub (kalau folder ini repo git). Gagal = lanjut dengan bank lokal."""
+    import subprocess
+
+    from .dasar import AKAR, TANPA_JENDELA
+
+    if not (AKAR / ".git").exists() or __import__("os").environ.get("PABRIK_CLOUD"):
+        return
+    try:
+        r = subprocess.run(["git", "-C", str(AKAR), "pull", "--rebase", "--autostash", "-q", "origin", "main"],
+                           capture_output=True, text=True, timeout=120, creationflags=TANPA_JENDELA)
+        if r.returncode != 0:
+            log.info(f"git pull gagal (lanjut dengan bank lokal): {r.stderr.strip()[:200]}")
+    except (OSError, subprocess.TimeoutExpired) as e:
+        log.info(f"git pull dilewati: {e}")
+
+
 def _wib():
     from datetime import timezone
 
@@ -226,6 +243,7 @@ def otomatis():
         log.info("Belum login YouTube (shorts login). Putaran dilewati supaya GPU tidak dipakai percuma.")
         return None
     _bersihkan_lama(log)
+    _tarik_git(log)
     # Target 1 video per hari (tanggal WIB), dicek langsung ke channel supaya laptop & cloud tidak dobel upload.
     sudah = tayang_hari_ini(cfg)
     if len(sudah) >= cfg.get("maks_upload_per_hari", 1):
