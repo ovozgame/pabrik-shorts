@@ -695,5 +695,131 @@
     "youtube_id": null,
     "url": null,
     "galat_upload": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+  },
+  {
+    "id": "20261119-0435-numbers-in-the-plastic-recycling-triangl",
+    "waktu": "2026-11-19T05:40:16",
+    "topik": "Numbers in the plastic recycling triangle",
+    "gaya": "infografis-3d",
+    "judul": "That Plastic Triangle Doesn't Mean Recyclable",
+    "deskripsi_lengkap": "The number inside the plastic triangle is a resin identification code, introduced in 1988 to identify the type of plastic. It does not mean an item is recyclable. In 2013 the standard replaced the chasing arrows with a solid triangle, and putting non-recyclable plastic in the bin is called wishcycling.\n\nSource: Resin identification code - Wikipedia (https://en.wikipedia.org/wiki/Resin_identification_code)\nScript written with AI assistance (Claude), AI voice narration.\n\n#shorts #YouShouldKnow #DidYouKnow #RecyclingSymbol #ResinIdentificationCode",
+    "tag": [
+      "recycling symbol",
+      "resin identification code",
+      "plastic numbers",
+      "is it recyclable",
+      "wishcycling",
+      "recycling myths",
+      "everyday facts"
+    ],
+    "naskah": {
+      "gaya": "infografis",
+      "visual_hook": {
+        "tipe": "sampul",
+        "judul": "Does this triangle mean *recyclable*?",
+        "ikon": "♻"
+      },
+      "simulasi": "kode-plastik.js",
+      "topik": "Numbers in the plastic recycling triangle",
+      "judul": "That Plastic Triangle Doesn't Mean Recyclable",
+      "hook": "That little triangle with a number on your plastic bottle? It doesn't actually mean you can recycle it.",
+      "gambar_hook": "",
+      "segmen": [
+        {
+          "teks": "It's called a resin identification code. The plastics industry introduced it in 1988 to show what kind of plastic an item is made of.",
+          "visual": {
+            "tipe": "angka",
+            "angka": "1988",
+            "satuan": "year introduced",
+            "ikon": "🏭",
+            "keterangan": "the *resin code* tells you the type of plastic"
+          }
+        },
+        {
+          "teks": "One means PET, used in drink bottles. Two is HDPE, like milk jugs. Five is polypropylene, and seven means other plastics.",
+          "visual": {
+            "tipe": "daftar",
+            "judul": "What the *numbers* mean",
+            "item": [
+              {
+                "ikon": "🥤",
+                "teks": "1 · PET: drink bottles"
+              },
+              {
+                "ikon": "🥛",
+                "teks": "2 · HDPE: milk jugs"
+              },
+              {
+                "ikon": "🥡",
+                "teks": "5 · PP: food tubs"
+              },
+              {
+                "ikon": "❓",
+                "teks": "7 · Other plastics"
+              }
+            ]
+          }
+        },
+        {
+          "teks": "But the number only names the plastic. Whether it actually gets recycled depends on what your local facility accepts.",
+          "visual": {
+            "tipe": "fakta",
+            "label": "Myth",
+            "teks": "Triangle = *recyclable*"
+          }
+        },
+        {
+          "teks": "In 2013, the standard was updated to replace the chasing arrows with a plain solid triangle.",
+          "visual": {
+            "tipe": "banding",
+            "judul": "The symbol changed in *2013*",
+            "kiri": {
+              "judul": "Before",
+              "ikon": "♻",
+              "teks": "Chasing arrows"
+            },
+            "kanan": {
+              "judul": "After",
+              "ikon": "🔺",
+              "teks": "Solid triangle"
+            },
+            "warna_kiri": "koral",
+            "warna_kanan": "mint"
+          }
+        },
+        {
+          "teks": "Tossing plastic in the recycling bin just hoping it gets recycled even has a name: wishcycling.",
+          "visual": {
+            "tipe": "fakta",
+            "label": "Fact",
+            "ikon": "🗑",
+            "teks": "Hoping it recycles = *wishcycling*"
+          }
+        }
+      ],
+      "penutup": "Check your local rules before you toss it. Subscribe to You Should Know Republic for the next tiny thing.",
+      "deskripsi": "The number inside the plastic triangle is a resin identification code, introduced in 1988 to identify the type of plastic. It does not mean an item is recyclable. In 2013 the standard replaced the chasing arrows with a solid triangle, and putting non-recyclable plastic in the bin is called wishcycling.",
+      "tag": [
+        "recycling symbol",
+        "resin identification code",
+        "plastic numbers",
+        "is it recyclable",
+        "wishcycling",
+        "recycling myths",
+        "everyday facts"
+      ],
+      "sumber": [
+        {
+          "judul": "Resin identification code - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Resin_identification_code"
+        }
+      ]
+    },
+    "durasi": 49.2,
+    "file": "/home/runner/work/pabrik-shorts/pabrik-shorts/hasil/20261119-0435-numbers-in-the-plastic-recycling-triangl/video.mp4",
+    "status": "belum_diunggah",
+    "youtube_id": null,
+    "url": null,
+    "galat_upload": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
   }
 ]
