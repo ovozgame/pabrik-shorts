@@ -515,7 +515,8 @@ async function siapkanDasar(s) {
   font3d = await new Promise((ok, gagal) => new TTFLoader().load('/fonts/BarlowCondensed-Bold.ttf', j => ok(new FontLoader().parse(j)), undefined, gagal));
   for (const [ch, url] of Object.entries(s.ikon || {})) { const img = await muatGambar(url); if (img) ikonImg[ch] = img; }
   renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
-  renderer.setPixelRatio(1); renderer.setSize(W, H, false);
+  const sk = Math.min(1, Math.max(0.4, +(s.skala || 1)));   // skala render internal (server tanpa GPU memakai < 1)
+  renderer.setPixelRatio(1); renderer.setSize(Math.round(W * sk), Math.round(H * sk), false);
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
   renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.localClippingEnabled = true;

@@ -18,7 +18,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from .dasar import D_MUSIK, TANPA_JENDELA, ffmpeg_exe
 
 log = logging.getLogger("pabrik")
-W, H, FPS = 1080, 1920, 30
+W, H, FPS = 1080, 1920, 60
 X0, LEBAR = 90, 900          # area isi (aman dari tombol Shorts di kanan)
 Y0, Y1 = 330, 1360           # area isi vertikal (di bawah header, di atas subtitle)
 FONT_DIR = Path("C:/Windows/Fonts")

@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw, ImageFont
 from .dasar import D_MUSIK, TANPA_JENDELA, ffmpeg_exe
 
 log = logging.getLogger("pabrik")
-W, H, FPS = 1080, 1920, 30
+W, H, FPS = 1080, 1920, 60
 XF = 0.35  # durasi transisi silang (detik)
 ZOOM = 1.14
 KUNING = (255, 214, 0)

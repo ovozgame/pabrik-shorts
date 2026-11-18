@@ -9,6 +9,7 @@ import http.server
 import io
 import logging
 import math
+import os
 import random
 import subprocess
 import threading
@@ -20,7 +21,7 @@ from . import infografis as ig
 from .dasar import AKAR, D_MUSIK, TANPA_JENDELA, ffmpeg_exe
 
 log = logging.getLogger("pabrik")
-W, H, FPS = 1080, 1920, 30
+W, H, FPS = 1080, 1920, 60
 BATCH = 12
 IKON_TETAP = ["💡", "🔔", "👆", "❓", "🔍"]
 
@@ -82,7 +83,8 @@ def _spec(data, rentang, durasi, cfg, gambar=None):
     mulai = [max(0.0, rentang[i][0] - 0.12) for i in range(n)]
     batas = mulai[1:] + [durasi]
     ch = cfg.get("channel", {})
-    spec = {"penutup": {"slogan": ch.get("slogan"), "ajakan": ch.get("ajakan")}, "ikon": _ikon_dipakai(data)}
+    skala = float(os.environ.get("PABRIK_SKALA_3D") or cfg.get("skala_render_3d", 1.0))
+    spec = {"penutup": {"slogan": ch.get("slogan"), "ajakan": ch.get("ajakan")}, "ikon": _ikon_dipakai(data), "skala": skala}
     kode = kode_simulasi(data)
     if kode:
         spec.update(mode="simulasi", kode=kode,
@@ -117,6 +119,11 @@ def _halaman(pw, srv, spec, salah):
 
 
 _SCRIM = None
+
+
+def _bingkai(url_data):
+    img = Image.open(io.BytesIO(base64.b64decode(url_data.split(",", 1)[1]))).convert("RGB")
+    return img if img.size == (W, H) else img.resize((W, H), Image.BICUBIC)
 
 
 def _scrim():
@@ -171,7 +178,7 @@ def pratinjau(data, cfg, tujuan_png, n=8):
         browser.close()
     header, sub = ig._header(0), ig.Subtitle(kata)
     judul = _judul_atas(data["judul"]) if spec["mode"] == "simulasi" else None
-    ims = [_tempel_hud(Image.open(io.BytesIO(base64.b64decode(u.split(",", 1)[1]))).convert("RGB"), t, durasi, header, sub, judul)
+    ims = [_tempel_hud(_bingkai(u), t, durasi, header, sub, judul)
            .resize((270, 480)) for t, u in zip(ts, urls)]
     lembar = Image.new("RGB", (len(ims) * 280, 500), "white")
     d = ImageDraw.Draw(lembar)
@@ -226,7 +233,7 @@ def rakit(data, gambar, rentang, kata, narasi_wav, durasi, tujuan, cfg, episode=
                 for awal in range(0, total, BATCH):
                     ts = [k / FPS for k in range(awal, min(total, awal + BATCH))]
                     for t, u in zip(ts, page.evaluate("ts => window.renderFrames(ts)", ts)):
-                        frame = Image.open(io.BytesIO(base64.b64decode(u.split(",", 1)[1]))).convert("RGB")
+                        frame = _bingkai(u)
                         proc.stdin.write(_tempel_hud(frame, t, durasi, header, sub, judul).tobytes())
                     if awal % (FPS * 10) < BATCH:
                         log.info(f"  render 3D {awal / FPS:4.0f}/{durasi:.0f} dtk")

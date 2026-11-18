@@ -551,5 +551,17 @@
     "url": "https://youtube.com/shorts/pVboRDZQJAw",
     "waktu_unggah": "2026-11-18T18:08:37",
     "privasi": "public"
+  },
+  {
+    "id": "20261118-3d-airplane",
+    "waktu": "2026-11-18T18:32:46",
+    "topik": "Tiny hole in airplane windows",
+    "judul": "Why Airplane Windows Have a Tiny Hole (3D Simulation)",
+    "gaya": "simulasi-3d",
+    "status": "diunggah",
+    "youtube_id": "KlJLI_ehYuc",
+    "url": "https://youtube.com/shorts/KlJLI_ehYuc",
+    "waktu_unggah": "2026-11-18T18:32:46",
+    "file": "kerja/uji3d-airplane/video.mp4"
   }
 ]

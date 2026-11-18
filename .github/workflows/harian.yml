@@ -20,10 +20,11 @@ concurrency:
 jobs:
   produksi:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 150
     env:
       PABRIK_KUNCI: ${{ secrets.PABRIK_KUNCI }}
       PABRIK_CLOUD: "1"
+      PABRIK_SKALA_3D: "0.6"   # render 3D di skala 0.6 lalu diperbesar ke 1080x1920 (60fps tetap muat waktu)
       TZ: Asia/Jakarta
       MODE: ${{ github.event.inputs.mode || 'otomatis' }}
     steps:
