@@ -694,6 +694,7 @@ function buatToolkit() {
     camera.position.set(...ambil('pos')); camera.lookAt(...ambil('lihat'));
     const fov = kunci[0].fov ? K.kunci(t, kunci.map(x => [x.t, x.fov ?? kunci[0].fov])) : 35;
     if (camera.fov !== fov) { camera.fov = fov; camera.updateProjectionMatrix(); }
+    camera.updateMatrixWorld();   // label yang dijepit ke area aman memakai posisi kamera bingkai INI, bukan bingkai sebelumnya
   };
   K.muncul = (obj, t, t0, dur = 0.5, jenis = 'pop') => {
     if (!obj.userData.skalaAsal) obj.userData.skalaAsal = obj.scale.clone();

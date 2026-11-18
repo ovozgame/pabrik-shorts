@@ -93,5 +93,6 @@
       "judul": "The Drive: The Moylan arrow",
       "url": "https://www.thedrive.com/news/the-moylan-arrow-is-one-of-fords-best-contributions-to-car-design"
     }
-  ]
+  ],
+  "simulasi": "panah-bensin.js"
 }
