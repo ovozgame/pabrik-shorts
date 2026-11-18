@@ -745,6 +745,7 @@ window.siapkanSimulasi = async (s) => {
 
 function perbaruiSimulasi(t) {
   updateSim(t);
+  camera.updateMatrixWorld();   // juga untuk program yang menggerakkan kamera sendiri (tanpa K.kamera)
   const q = new THREE.Quaternion(), wp = new THREE.Vector3(), ws = new THREE.Vector3();
   for (const p of papanHadap) {
     if (!p.parent) continue;
