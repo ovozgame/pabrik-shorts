@@ -1,0 +1,122 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Why do coins have *ridges*?",
+    "ikon": "🪙"
+  },
+  "simulasi": "gerigi-koin.js",
+  "topik": "Ridges on the edge of coins",
+  "judul": "Why Do Some Coins Have Ridges on the Edge?",
+  "hook": "Run your thumb along a quarter and you'll feel tiny ridges. A penny has none. That's no accident.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "Those ridges are called reeding. Dimes and quarters were once made of real silver, worth shaving.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "FACT",
+        "ikon": "🪙",
+        "teks": "The ridges are called *reeding*"
+      }
+    },
+    {
+      "teks": "People shaved metal off coin edges, melted the shavings, and still spent the coin at full value. That's clipping.",
+      "visual": {
+        "tipe": "langkah",
+        "judul": "The *clipping* trick",
+        "item": [
+          "Shave the edge",
+          "Melt the shavings",
+          "Spend the coin anyway"
+        ]
+      }
+    },
+    {
+      "teks": "Ridges ruin the trick. Shave even a little and the ridges vanish, so a tampered coin is obvious.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "Shaved edge, *exposed*",
+        "kiri": {
+          "judul": "Smooth edge",
+          "teks": "Shaving is hard to spot",
+          "ikon": "🔍"
+        },
+        "kanan": {
+          "judul": "Ridged edge",
+          "teks": "Missing ridges show at once",
+          "ikon": "✂"
+        },
+        "warna_kiri": "koral",
+        "warna_kanan": "mint"
+      }
+    },
+    {
+      "teks": "Today a dime has 118 reeds and a quarter 119, though both lost their silver in 1965.",
+      "visual": {
+        "tipe": "bar",
+        "judul": "Reeds on *US coins*",
+        "item": [
+          {
+            "label": "Dime",
+            "nilai": 118,
+            "tampil": "118"
+          },
+          {
+            "label": "Quarter",
+            "nilai": 119,
+            "tampil": "119"
+          },
+          {
+            "label": "Half dollar",
+            "nilai": 150,
+            "tampil": "150"
+          }
+        ]
+      }
+    },
+    {
+      "teks": "The ridges stayed as tradition, and they help visually impaired people tell coins apart by touch.",
+      "visual": {
+        "tipe": "daftar",
+        "judul": "Why they *stayed*",
+        "item": [
+          {
+            "ikon": "🪙",
+            "teks": "Tradition"
+          },
+          {
+            "ikon": "👆",
+            "teks": "Tell coins apart by touch"
+          }
+        ]
+      }
+    }
+  ],
+  "penutup": "Tiny ridges, big trust. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "The ridges on the edge of dimes and quarters are called reeding. They began on gold and silver coins to stop clipping, where people shaved metal off coin edges. US dimes and quarters lost their silver in 1965, but the ridges stayed: a dime has 118 and a quarter 119, and they help visually impaired people tell coins apart by touch.",
+  "tag": [
+    "coin ridges",
+    "reeding",
+    "why coins have ridges",
+    "coin clipping",
+    "quarter",
+    "dime",
+    "coins explained",
+    "how things work"
+  ],
+  "sumber": [
+    {
+      "judul": "Wikipedia: Reeding",
+      "url": "https://en.wikipedia.org/wiki/Reeding"
+    },
+    {
+      "judul": "Mental Floss: Why Do Coins Have Ridges?",
+      "url": "https://www.mentalfloss.com/article/28044/how-many-ridges-are-quarter-and-why-are-they-there-first-place"
+    },
+    {
+      "judul": "CoinSite: Why don't the penny and nickel have reeded edges?",
+      "url": "https://coinsite.com/why-dont-the-penny-and-nickel-have-reeded-edges/"
+    }
+  ]
+}
