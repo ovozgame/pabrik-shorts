@@ -31,6 +31,7 @@ BAWAAN = {
     "tema_channel": "\"useless\" education about tiny everyday things (objects, habits, symbols, designs, codes, labels) that turn out to have a detailed reason, explained as infographics",
     "gaya_video": "infografis",
     "bahasa_video": "en",
+    "gaya_render": "3d",  # "3d" = Three.js full 3D (cadangan otomatis ke 2D kalau gagal), "2d" = infografis datar
     "channel": {"nama": "YouShouldKnowRepublic", "slogan": "Tiny things. Real reasons.", "ajakan": "for the next tiny thing", "ikon_penutup": "💡"},
     "durasi_target_detik": 45,
     "suara": "en-US-BrianNeural",

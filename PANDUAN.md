@@ -6,7 +6,7 @@ Tidak memakai LLM lokal Anda (Ollama/Voz.AI).
 
 ```
  18:17 WIB  GitHub Actions (server GitHub, laptop boleh mati; cadangan 20:43)  -> ambil 1 naskah dari bank di repo ovozgame/pabrik-shorts:
-              suara narasi (Edge TTS en-US-BrianNeural) -> video infografis 1080x1920 -> upload ke YouTube
+              suara narasi (Edge TTS en-US-BrianNeural) -> video infografis FULL 3D 1080x1920 (Three.js) -> upload ke YouTube
 Senin 08:23 WIB GitHub Actions                             -> laporan mingguan dikirim sebagai Issue (masuk email)
  09:00      Tugas Claude (aplikasi Claude, saat laptop menyala) -> riset & cek fakta, tulis naskah, stok bank >= 10, push ke GitHub
  21:00      Tugas Windows (cadangan)                          -> kalau hari itu belum ada video, laptop yang membuat & mengunggah

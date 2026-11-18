@@ -59,7 +59,15 @@ def _ambil_naskah(cfg, log, topik):
         ada = {v["judul"].strip().lower() for v in unggah.daftar_upload()} if unggah.sudah_login() else set()
     except Exception:
         ada = set()
-    for p in nk.daftar():
+    # Naskah yang sudah punya simulasi 3D didahulukan (gaya utama channel); sisanya menunggu simulasinya ditulis.
+    def _punya_simulasi(p):
+        try:
+            return bool(nk.muat(p).get("simulasi"))
+        except Exception:
+            return False
+
+    urutan = sorted(nk.daftar(), key=lambda p: (not _punya_simulasi(p), p.name))
+    for p in urutan:
         try:
             judul = nk.muat(p)["judul"].strip().lower()
         except Exception as e:
@@ -117,11 +125,22 @@ def _buat(cfg, log, topik, unggah_ya, privasi):
                                            gaya=cfg["gaya_gambar_infografis"])
             peta = {i: p for i, p in zip(butuh, hasil) if p}
         try:  # nomor episode dari jumlah video di channel (sama benar di laptop maupun di server)
-            episode = 1 + len(unggah.daftar_upload())
+            episode = 1 + len(episode_di_channel())
         except Exception:
-            episode = 1 + sum(1 for r in baca_riwayat() if r.get("gaya") == "infografis" and r.get("status") == "diunggah")
+            episode = 1 + sum(1 for r in baca_riwayat() if str(r.get("gaya", "")).startswith("infografis") and r.get("status") == "diunggah")
         log.info(f"Merakit video infografis (episode #{episode:03d})...")
-        mp4 = infografis.rakit(data, peta, rentang, kata, wav, durasi, folder / "video.mp4", cfg, episode)
+        mp4 = None
+        if cfg.get("gaya_render", "3d") == "3d":
+            try:
+                from . import render3d
+
+                log.info("  gaya: full 3D")
+                mp4 = render3d.rakit(data, peta, rentang, kata, wav, durasi, folder / "video.mp4", cfg, episode)
+                gaya = "infografis-3d"
+            except Exception as e:  # 3D gagal: video tetap dibuat dengan gaya 2D supaya jadwal tidak terlewat
+                log.info(f"  render 3D gagal, pakai gaya 2D: {str(e)[:300]}")
+        if mp4 is None:
+            mp4 = infografis.rakit(data, peta, rentang, kata, wav, durasi, folder / "video.mp4", cfg, episode)
         _cuplik(mp4, folder / "sampul.jpg", min(2.0, durasi / 2))
     else:
         log.info("Membuat gambar...")
@@ -207,12 +226,31 @@ def _wib():
     return timezone(timedelta(hours=7))
 
 
+def judul_episode():
+    """Judul semua episode buatan pabrik (dari bank naskah). Video lain di channel (mis. klip game) tidak dihitung."""
+    import json as _json
+
+    hasil = set()
+    for d in ("antri", "terpakai"):
+        for p in (nk.D_NASKAH / d).glob("*.json"):
+            try:
+                hasil.add(_json.loads(p.read_text(encoding="utf-8"))["judul"].strip().lower())
+            except Exception:
+                pass
+    return hasil
+
+
+def episode_di_channel(daftar=None):
+    ep = judul_episode()
+    return [v for v in (daftar if daftar is not None else unggah.daftar_upload()) if v["judul"].strip().lower() in ep]
+
+
 def tayang_hari_ini(cfg):
-    """Judul video yang terbit hari ini (WIB): dari channel YouTube, ditambah riwayat lokal."""
+    """Judul EPISODE yang terbit hari ini (WIB): dari channel YouTube, ditambah riwayat lokal."""
     hari = datetime.now(_wib()).date()
     judul = []
     try:
-        judul = [v["judul"] for v in unggah.daftar_upload(20) if v["terbit"].astimezone(_wib()).date() == hari]
+        judul = [v["judul"] for v in episode_di_channel(unggah.daftar_upload(50)) if v["terbit"].astimezone(_wib()).date() == hari]
     except Exception:  # API tidak terjangkau: pakai riwayat lokal saja
         pass
     for r in baca_riwayat():

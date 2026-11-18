@@ -112,6 +112,28 @@ def cmd_laporan(a):
     _cetak(teks)
 
 
+def cmd_pratinjau(a):
+    """Render beberapa bingkai (dengan narasi asli) jadi satu lembar PNG untuk diperiksa."""
+    import json
+
+    from . import naskah as nk
+    from . import render3d
+    from .dasar import D_KERJA
+
+    p = Path(a.naskah)
+    if not p.exists():
+        p = nk.cari(a.naskah) or p
+    d = nk.muat(p) if p.exists() else None
+    if d is None:
+        raise SystemExit(f"Naskah tidak ditemukan: {a.naskah}")
+    tujuan = Path(a.keluar) if a.keluar else D_KERJA / f"pratinjau-{p.stem}.png"
+    info = render3d.pratinjau(d, muat_pengaturan(), tujuan)
+    _cetak(f"Pratinjau ({info['mode']}, {info['durasi']:.1f} dtk): {tujuan}")
+    _cetak("Bingkai pada detik: " + ", ".join(f"{t:.1f}" for t in info["waktu"]))
+    if info["peringatan"]:
+        _cetak("Peringatan halaman: " + json.dumps(info["peringatan"])[:500])
+
+
 def cmd_judul_channel(a):
     from datetime import timedelta, timezone
 
@@ -289,6 +311,9 @@ def main(argv=None):
     j.add_argument("jam", nargs="*")
     sub.add_parser("naskah")
     sub.add_parser("judul-channel")
+    pr = sub.add_parser("pratinjau")
+    pr.add_argument("naskah")
+    pr.add_argument("--keluar")
     lp = sub.add_parser("laporan")
     lp.add_argument("--hari", type=int, default=7)
     tn = sub.add_parser("tambah-naskah")
@@ -304,7 +329,7 @@ def main(argv=None):
     a = p.parse_args(argv)
     peta = {"buat": cmd_buat, "tambah": cmd_tambah, "antrian": cmd_antrian, "riwayat": cmd_riwayat,
             "unggah": cmd_unggah, "jadwal": cmd_jadwal, "naskah": cmd_naskah, "isi-naskah": cmd_isi_naskah,
-            "tambah-naskah": cmd_tambah_naskah, "laporan": cmd_laporan, "judul-channel": cmd_judul_channel, "login": cmd_login, "cek": cmd_cek,
+            "tambah-naskah": cmd_tambah_naskah, "laporan": cmd_laporan, "judul-channel": cmd_judul_channel, "pratinjau": cmd_pratinjau, "login": cmd_login, "cek": cmd_cek,
             "otomatis": lambda a: proses.otomatis()}
     if a.cmd not in peta:
         _cetak(BANTUAN)

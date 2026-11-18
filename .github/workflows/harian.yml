@@ -20,7 +20,7 @@ concurrency:
 jobs:
   produksi:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     env:
       PABRIK_KUNCI: ${{ secrets.PABRIK_KUNCI }}
       PABRIK_CLOUD: "1"
@@ -34,6 +34,13 @@ jobs:
           cache: pip
       - name: Pasang pustaka
         run: pip install -r requirements.txt
+      - name: Cache Chromium (render 3D)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+      - name: Pasang Chromium untuk render 3D
+        run: python -m playwright install --with-deps chromium
       - name: Cek komponen
         run: python jalankan.py cek
       - name: Produksi

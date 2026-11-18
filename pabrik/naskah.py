@@ -56,6 +56,12 @@ def periksa_format(d):
             if not _bersih(s.get("teks", "")):
                 masalah.append(f"segmen {i + 1} tanpa teks")
             masalah += [f"segmen {i + 1}: {m}" for m in periksa_visual(s.get("visual"))]
+    if d.get("simulasi"):
+        p = AKAR / "naskah" / "simulasi" / Path(str(d["simulasi"])).name
+        if not p.exists():
+            masalah.append(f"file simulasi {p.name} tidak ada di naskah/simulasi")
+        elif "export default" not in p.read_text(encoding="utf-8"):
+            masalah.append(f"file simulasi {p.name} tidak punya 'export default function'")
     for i, s in enumerate(seg if not info else []):
         if not _bersih(s.get("teks", "")) or not _bersih(s.get("gambar", "")):
             masalah.append(f"segmen {i + 1} tidak lengkap")
@@ -76,6 +82,7 @@ def rapikan(d):
         segmen = [{"teks": _bersih(s["teks"]), "gambar": _bersih(s["gambar"])} for s in d["segmen"]]
     return {
         **({"gaya": "infografis", "visual_hook": d["visual_hook"]} if info else {}),
+        **({"simulasi": Path(str(d["simulasi"])).name} if d.get("simulasi") else {}),
         "topik": _bersih(d["topik"]),
         "judul": _bersih(d["judul"]).replace("<", "").replace(">", "")[:100],
         "hook": _bersih(d["hook"]),
