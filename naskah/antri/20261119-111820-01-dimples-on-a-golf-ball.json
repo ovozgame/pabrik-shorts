@@ -1,0 +1,91 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Why do golf balls have *dimples*?",
+    "ikon": "⛳"
+  },
+  "simulasi": "lesung-bola-golf.js",
+  "topik": "Dimples on a golf ball",
+  "judul": "Why Do Golf Balls Have Dimples?",
+  "hook": "A golf ball has hundreds of little dents. Smooth would look faster, but smooth is actually slower.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "Air flowing around a smooth ball breaks away early, leaving a wide, low-pressure wake that drags the ball back.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "FACT",
+        "ikon": "💨",
+        "teks": "Smooth ball = *wide wake* = more drag"
+      }
+    },
+    {
+      "teks": "Dimples stir the thin layer of air hugging the ball into turbulence, so the flow clings on longer.",
+      "visual": {
+        "tipe": "langkah",
+        "judul": "What *dimples* do",
+        "item": [
+          "Stir the air layer",
+          "Flow clings longer",
+          "Wake gets narrower"
+        ]
+      }
+    },
+    {
+      "teks": "That shrinks the wake, which means less pressure drag. Dimpled balls fly farther than smooth ones.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "Smooth vs *dimpled*",
+        "kiri": {
+          "judul": "Smooth",
+          "teks": "Wide wake, more drag",
+          "ikon": "⚪"
+        },
+        "kanan": {
+          "judul": "Dimpled",
+          "teks": "Narrow wake, flies farther",
+          "ikon": "⛳"
+        },
+        "warna_kiri": "koral",
+        "warna_kanan": "mint"
+      }
+    },
+    {
+      "teks": "Backspin adds lift by bending the airflow, and dimples make that lift stronger.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "FACT",
+        "ikon": "🔄",
+        "teks": "Backspin + dimples = more *lift*"
+      }
+    },
+    {
+      "teks": "Most modern balls have about 300 to 500 dimples. English engineer William Taylor patented a dimple design in 1905.",
+      "visual": {
+        "tipe": "angka",
+        "angka": "500",
+        "keterangan": "Most modern balls have about 300 to 500 dimples",
+        "ikon": "⛳"
+      }
+    }
+  ],
+  "penutup": "Tiny dents, long flight. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "Dimples make the thin boundary layer of air around a golf ball turbulent, so the airflow stays attached longer and leaves a narrower low-pressure wake, which means less pressure drag. Backspin generates lift, and dimples increase it. Most modern balls have about 300 to 500 dimples, and English engineer William Taylor registered a dimple patent in 1905. Shown as a 3D simulation.",
+  "tag": [
+    "golf ball dimples",
+    "why golf balls have dimples",
+    "aerodynamics",
+    "drag",
+    "golf",
+    "physics",
+    "how things work",
+    "3d simulation"
+  ],
+  "sumber": [
+    {
+      "judul": "Wikipedia: Golf ball",
+      "url": "https://en.wikipedia.org/wiki/Golf_ball"
+    }
+  ]
+}

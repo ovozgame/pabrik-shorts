@@ -1,0 +1,99 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Why is the sink pipe *bent*?",
+    "ikon": "🚰"
+  },
+  "simulasi": "pipa-u-wastafel.js",
+  "topik": "U-bend trap under the sink",
+  "judul": "Why Is the Pipe Under Your Sink Bent?",
+  "hook": "Look under any sink and the pipe dips into a strange bend. It's not there to save space.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "That bend is called a trap. After every use, a little water stays behind in the dip.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "FACT",
+        "ikon": "💧",
+        "teks": "The bend is called a *trap*"
+      }
+    },
+    {
+      "teks": "That water is a seal. It blocks sewer gas from drifting up the drain into your home.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "The *water seal*",
+        "kiri": {
+          "judul": "No water",
+          "teks": "Sewer gas comes up",
+          "ikon": "💨"
+        },
+        "kanan": {
+          "judul": "Water in the bend",
+          "teks": "Gas is blocked",
+          "ikon": "💧"
+        },
+        "warna_kiri": "koral",
+        "warna_kanan": "mint"
+      }
+    },
+    {
+      "teks": "Fresh water pushes the old water through, so the seal renews itself every time you use the tap.",
+      "visual": {
+        "tipe": "langkah",
+        "judul": "A seal that *renews*",
+        "item": [
+          "Tap runs",
+          "Old water is pushed out",
+          "Fresh water stays"
+        ]
+      }
+    },
+    {
+      "teks": "The dip also catches small heavy things, like a ring or a coin dropped down the drain.",
+      "visual": {
+        "tipe": "daftar",
+        "judul": "Also catches",
+        "item": [
+          {
+            "ikon": "💍",
+            "teks": "Rings"
+          },
+          {
+            "ikon": "🪙",
+            "teks": "Coins"
+          }
+        ]
+      }
+    },
+    {
+      "teks": "Alexander Cumming invented the S-shaped trap in 1775. A trap that dries out can let the smell back in.",
+      "visual": {
+        "tipe": "angka",
+        "angka": "1775",
+        "keterangan": "Alexander Cumming invents the S-shaped trap",
+        "ikon": "🔧"
+      }
+    }
+  ],
+  "penutup": "One bend, zero stink. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "The bend in the pipe under a sink is a trap. It holds a little water that works as a seal, stopping sewer gas from coming back up the drain into the building. It also catches small heavy objects such as jewellery or coins. The S-shaped trap was invented by Alexander Cumming in 1775, and a trap that dries out loses its seal. Shown as a 3D simulation.",
+  "tag": [
+    "sink trap",
+    "u-bend",
+    "p-trap",
+    "plumbing",
+    "why sink pipe is bent",
+    "sewer gas",
+    "how things work",
+    "3d simulation"
+  ],
+  "sumber": [
+    {
+      "judul": "Wikipedia: Trap (plumbing)",
+      "url": "https://en.wikipedia.org/wiki/Trap_(plumbing)"
+    }
+  ]
+}

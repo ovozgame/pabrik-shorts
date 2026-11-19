@@ -1,0 +1,101 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Why are manhole covers *round*?",
+    "ikon": "🕳"
+  },
+  "simulasi": "tutup-got-bulat.js",
+  "topik": "Why manhole covers are round",
+  "judul": "Why Are Manhole Covers Round?",
+  "hook": "Almost every manhole cover you walk over is round. Engineers have very good reasons for that.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "A round cover can't fall through its own hole. Turn it any way you like, and it's always wider than the opening.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "FACT",
+        "ikon": "⭕",
+        "teks": "A round cover *can't fall in*"
+      }
+    },
+    {
+      "teks": "A square cover can. Tilt it, line it up with the diagonal, and it drops right down the shaft.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "Round vs *square*",
+        "kiri": {
+          "judul": "Square",
+          "teks": "Slips through the diagonal",
+          "ikon": "⬛"
+        },
+        "kanan": {
+          "judul": "Round",
+          "teks": "Always wider than the hole",
+          "ikon": "⭕"
+        },
+        "warna_kiri": "koral",
+        "warna_kanan": "mint"
+      }
+    },
+    {
+      "teks": "Cast iron covers can weigh 100 to 300 pounds. A round one can simply be rolled on its edge.",
+      "visual": {
+        "tipe": "angka",
+        "angka": "300",
+        "satuan": "lb",
+        "keterangan": "Cast iron covers weigh 100 to 300 pounds",
+        "ikon": "🏋"
+      }
+    },
+    {
+      "teks": "And a circle never needs lining up. Drop it in at any angle and it fits.",
+      "visual": {
+        "tipe": "daftar",
+        "judul": "Why *round* wins",
+        "item": [
+          {
+            "ikon": "🕳",
+            "teks": "Can't fall in"
+          },
+          {
+            "ikon": "🛞",
+            "teks": "Rolls on its edge"
+          },
+          {
+            "ikon": "🔄",
+            "teks": "Fits at any angle"
+          }
+        ]
+      }
+    },
+    {
+      "teks": "Round isn't a law, though. Nashua, New Hampshire, used triangular covers that point the way the water flows.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "FACT",
+        "ikon": "🔺",
+        "teks": "Nashua used *triangular* covers pointing along the flow"
+      }
+    }
+  ],
+  "penutup": "Simple shape, clever reason. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "Manhole covers are usually round because a round cover cannot fall through its own circular opening, while a square one can drop in diagonally. Cast iron covers can weigh 100 to 300 pounds, and a round one can be rolled and never needs to be rotated to line up. Nashua, New Hampshire, is known for triangular covers that point in the direction of the flow. Shown as a 3D simulation.",
+  "tag": [
+    "manhole cover",
+    "why manhole covers are round",
+    "engineering",
+    "design",
+    "everyday objects",
+    "how things work",
+    "3d simulation",
+    "geometry"
+  ],
+  "sumber": [
+    {
+      "judul": "Wikipedia: Manhole cover",
+      "url": "https://en.wikipedia.org/wiki/Manhole_cover"
+    }
+  ]
+}
