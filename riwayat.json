@@ -1106,5 +1106,128 @@
     "url": "https://youtube.com/shorts/60P87nIdyLU",
     "waktu_unggah": "2026-11-20T03:22:37",
     "privasi": "public"
+  },
+  {
+    "id": "20261121-0216-plu-codes-on-fruit-stickers",
+    "waktu": "2026-11-21T03:07:40",
+    "topik": "PLU codes on fruit stickers",
+    "gaya": "infografis-3d",
+    "judul": "What the Numbers on Fruit Stickers Mean",
+    "deskripsi_lengkap": "The number on a fruit sticker is a PLU (price look-up) code, used since 1990. Conventional produce gets a four-digit code in the 3000-4000 range, and a 9 in front marks organic. The 8xxxx range was once planned for GMO produce but was opened for general use.\n\nSource: Price look-up code - Wikipedia (https://en.wikipedia.org/wiki/Price_look-up_code)\nScript written with AI assistance (Claude), AI voice narration.\n\n#shorts #YouShouldKnow #DidYouKnow #FruitStickerCodes #PluCode",
+    "tag": [
+      "fruit sticker codes",
+      "plu code",
+      "organic produce",
+      "grocery facts",
+      "food labels",
+      "gmo myth",
+      "everyday facts"
+    ],
+    "naskah": {
+      "gaya": "infografis",
+      "visual_hook": {
+        "tipe": "sampul",
+        "judul": "What do *fruit sticker* numbers mean?",
+        "ikon": "🍎"
+      },
+      "simulasi": "stiker-buah.js",
+      "topik": "PLU codes on fruit stickers",
+      "judul": "What the Numbers on Fruit Stickers Mean",
+      "hook": "That little sticker on your apple has a code, and it tells the cashier more than you'd think.",
+      "gambar_hook": "",
+      "segmen": [
+        {
+          "teks": "It's called a PLU code, short for price look-up. These codes have been used since 1990 to ring up fresh produce.",
+          "visual": {
+            "tipe": "angka",
+            "angka": "1990",
+            "satuan": "PLU codes in use since",
+            "ikon": "🏷",
+            "keterangan": "*PLU* = price look-up code"
+          }
+        },
+        {
+          "teks": "Regular produce gets a four-digit number, usually in the 3000 or 4000 range.",
+          "visual": {
+            "tipe": "fakta",
+            "label": "Fact",
+            "ikon": "🍋",
+            "teks": "*4 digits* = conventional produce"
+          }
+        },
+        {
+          "teks": "Put a nine in front, making it five digits, and that same item is organic.",
+          "visual": {
+            "tipe": "banding",
+            "judul": "Spot the *organic* one",
+            "kiri": {
+              "judul": "4 digits",
+              "ikon": "🍅",
+              "teks": "Conventional"
+            },
+            "kanan": {
+              "judul": "9 + 4 digits",
+              "ikon": "🌱",
+              "teks": "Organic"
+            },
+            "warna_kiri": "kuning",
+            "warna_kanan": "mint"
+          }
+        },
+        {
+          "teks": "You may have heard that an eight in front means genetically modified. Those numbers were planned for that, but opened for general use instead.",
+          "visual": {
+            "tipe": "fakta",
+            "label": "Myth",
+            "teks": "Starts with 8 = *GMO*"
+          }
+        },
+        {
+          "teks": "The codes are managed by the International Federation for Produce Standards, a global group formed in 2001.",
+          "visual": {
+            "tipe": "daftar",
+            "judul": "Who runs the *codes*?",
+            "item": [
+              {
+                "ikon": "🌍",
+                "teks": "International Federation for Produce Standards"
+              },
+              {
+                "ikon": "📅",
+                "teks": "Global coalition formed in 2001"
+              },
+              {
+                "ikon": "🛒",
+                "teks": "One standard code system"
+              }
+            ]
+          }
+        }
+      ],
+      "penutup": "Check the sticker next time. Subscribe to You Should Know Republic for the next tiny thing.",
+      "deskripsi": "The number on a fruit sticker is a PLU (price look-up) code, used since 1990. Conventional produce gets a four-digit code in the 3000-4000 range, and a 9 in front marks organic. The 8xxxx range was once planned for GMO produce but was opened for general use.",
+      "tag": [
+        "fruit sticker codes",
+        "plu code",
+        "organic produce",
+        "grocery facts",
+        "food labels",
+        "gmo myth",
+        "everyday facts"
+      ],
+      "sumber": [
+        {
+          "judul": "Price look-up code - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Price_look-up_code"
+        }
+      ]
+    },
+    "durasi": 41.8,
+    "file": "/home/runner/work/pabrik-shorts/pabrik-shorts/hasil/20261121-0216-plu-codes-on-fruit-stickers/video.mp4",
+    "status": "diunggah",
+    "youtube_id": "vZ59XX7Abfo",
+    "url": "https://youtube.com/shorts/vZ59XX7Abfo",
+    "waktu_unggah": "2026-11-21T03:07:43",
+    "privasi": "public"
   }
 ]
