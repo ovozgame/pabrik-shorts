@@ -1,0 +1,99 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Why do new tires have *hairs*?",
+    "ikon": "🛞"
+  },
+  "simulasi": "rambut-ban.js",
+  "topik": "Rubber hairs on new tires",
+  "judul": "Why Do New Tires Have Little Rubber Hairs?",
+  "hook": "New tires are covered in tiny rubber hairs. They're leftovers from how the tire is made.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "A tire starts as a green tire: soft, uncured rubber with no tread. It goes into a hot mold.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "FACT",
+        "ikon": "🛞",
+        "teks": "It starts as a smooth *green tire*"
+      }
+    },
+    {
+      "teks": "Steam-pressurized bladders push the rubber outward against the mold, pressing in the tread pattern.",
+      "visual": {
+        "tipe": "langkah",
+        "judul": "Inside the *mold*",
+        "item": [
+          "Heat and pressure",
+          "Bladder pushes outward",
+          "Tread pressed in"
+        ]
+      }
+    },
+    {
+      "teks": "Air can get trapped between rubber and mold, so the mold is pierced with tiny vent holes.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "IMPORTANT",
+        "ikon": "💨",
+        "teks": "Trapped air needs a *way out*"
+      }
+    },
+    {
+      "teks": "Air escapes through them, soft rubber follows it in and hardens. Those are the hairs: vent spews.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "FACT",
+        "ikon": "💨",
+        "teks": "Rubber fills the vents: *vent spews*"
+      }
+    },
+    {
+      "teks": "They don't add grip. On the tread they wear off within a few miles; sidewall hairs can last months.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "Where they *go*",
+        "kiri": {
+          "judul": "Tread",
+          "teks": "Gone in a few miles",
+          "ikon": "🛞"
+        },
+        "kanan": {
+          "judul": "Sidewall",
+          "teks": "Can last months",
+          "ikon": "✅"
+        },
+        "warna_kiri": "kuning",
+        "warna_kanan": "mint"
+      }
+    }
+  ],
+  "penutup": "Fuzzy tire, clean mold. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "The little rubber hairs on new tires are called vent spews. A soft, uncured green tire is pressed against a hot mold by steam-pressurized bladders, and the mold has tiny vent holes so trapped air can escape. Rubber follows the air into those holes and cures there. They don't affect grip; tread hairs wear off within a few miles while sidewall hairs can last for months. Shown as a 3D simulation.",
+  "tag": [
+    "tires",
+    "vent spews",
+    "tire hairs",
+    "car facts",
+    "manufacturing",
+    "how things work",
+    "3d simulation",
+    "you should know"
+  ],
+  "sumber": [
+    {
+      "judul": "Toyo Tires Australia: Why do my tyres have hairs?",
+      "url": "https://www.toyotires.com.au/news/why-do-my-tyres-have-hairs"
+    },
+    {
+      "judul": "Jalopnik: Here's Why New Tires Have All Those Little Tiny Hairs",
+      "url": "https://jalopnik.com/1806094/new-tires-little-rubber-hairs-reason/"
+    },
+    {
+      "judul": "Motor1: No, Those Little Hairs Don't Make Your Tires Grip Better",
+      "url": "https://www.motor1.com/features/805426/why-new-tires-have-rubber-hairs/"
+    }
+  ]
+}

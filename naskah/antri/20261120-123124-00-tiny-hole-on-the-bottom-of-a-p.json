@@ -1,0 +1,100 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Why do padlocks have a *tiny hole*?",
+    "ikon": "🔒"
+  },
+  "simulasi": "lubang-gembok.js",
+  "topik": "Tiny hole on the bottom of a padlock",
+  "judul": "Why Do Padlocks Have a Tiny Hole on the Bottom?",
+  "hook": "Flip a padlock over and there's often a tiny hole. It's not a second keyhole.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "Padlocks live outside, in rain, humidity, even underwater. Water sneaks in through the keyway and around the shackle.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "FACT",
+        "ikon": "🌧",
+        "teks": "Water *always* gets inside"
+      }
+    },
+    {
+      "teks": "That little hole is a drain. Gravity pulls the water down and out, instead of letting it pool inside the body.",
+      "visual": {
+        "tipe": "langkah",
+        "judul": "How the *drain* works",
+        "item": [
+          "Water gets in",
+          "Gravity pulls it down",
+          "It drips out the hole"
+        ]
+      }
+    },
+    {
+      "teks": "Many padlocks are zinc plated carbon steel. Trapped water means rust, and rust makes the lock harder to open.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "With vs *without*",
+        "kiri": {
+          "judul": "No drain",
+          "teks": "Water pools, parts rust",
+          "ikon": "❌"
+        },
+        "kanan": {
+          "judul": "Drain hole",
+          "teks": "Water escapes",
+          "ikon": "✅"
+        },
+        "warna_kiri": "koral",
+        "warna_kanan": "mint"
+      }
+    },
+    {
+      "teks": "The hole can also take a drop of lubricant. Master Lock suggests lubricating every 3 to 6 months, never with dry graphite.",
+      "visual": {
+        "tipe": "angka",
+        "angka": "3-6",
+        "satuan": "months",
+        "keterangan": "How often Master Lock says to lubricate",
+        "ikon": "🔧"
+      }
+    },
+    {
+      "teks": "So keep it clean. If dirt clogs that hole, the water has nowhere to go.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "TIP",
+        "ikon": "💧",
+        "teks": "Keep the hole *clear* of dirt"
+      }
+    }
+  ],
+  "penutup": "Tiny hole, big job. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "The small hole on the bottom of many padlocks is a drainage port. Water gets in through the keyway and shackle openings, and the hole lets gravity drain it out before it can rust the steel parts inside. It can also be used to get a little lubricant into the lock; Master Lock recommends cleaning and lubricating every 3 to 6 months and never using dry graphite. Shown as a 3D simulation.",
+  "tag": [
+    "padlock",
+    "padlock hole",
+    "drain hole",
+    "locks",
+    "everyday objects",
+    "how things work",
+    "3d simulation",
+    "you should know"
+  ],
+  "sumber": [
+    {
+      "judul": "Monroe Engineering: Why Padlocks Have a Small Hole on the Bottom",
+      "url": "https://monroeengineering.com/blog/?p=19420"
+    },
+    {
+      "judul": "House Digest: What Is The Tiny Hole On The Bottom Of A Padlock For?",
+      "url": "https://www.housedigest.com/1809428/padlock-tiny-hole-bottom-use-explained-what-for"
+    },
+    {
+      "judul": "Master Lock: Care & Service of Master Lock Padlocks",
+      "url": "https://www.masterlock.com/cms/locker/care"
+    }
+  ]
+}
