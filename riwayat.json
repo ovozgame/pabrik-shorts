@@ -1229,5 +1229,131 @@
     "url": "https://youtube.com/shorts/vZ59XX7Abfo",
     "waktu_unggah": "2026-11-21T03:07:43",
     "privasi": "public"
+  },
+  {
+    "id": "20261122-0102-ferrite-bead-on-cables",
+    "waktu": "2026-11-22T01:38:06",
+    "topik": "Ferrite bead on cables",
+    "gaya": "infografis-3d",
+    "judul": "What's That Cylinder on Your Charger Cable?",
+    "deskripsi_lengkap": "The little cylinder on some cables is a ferrite bead. It acts like a filter that suppresses high-frequency electronic noise, turning it into a tiny amount of heat or reflecting it back, and it stops interference both leaving and entering the device.\n\nSource: Ferrite bead - Wikipedia (https://en.wikipedia.org/wiki/Ferrite_bead)\nScript written with AI assistance (Claude), AI voice narration.\n\n#shorts #YouShouldKnow #DidYouKnow #FerriteBead #CableCylinder",
+    "tag": [
+      "ferrite bead",
+      "cable cylinder",
+      "charger cable bump",
+      "emi noise",
+      "electronics explained",
+      "tech facts",
+      "how things work"
+    ],
+    "naskah": {
+      "gaya": "infografis",
+      "visual_hook": {
+        "tipe": "sampul",
+        "judul": "What's this *bump* on my cable?",
+        "ikon": "🔌"
+      },
+      "simulasi": "manik-ferit.js",
+      "topik": "Ferrite bead on cables",
+      "judul": "What's That Cylinder on Your Charger Cable?",
+      "hook": "Some cables have a weird little cylinder near the plug. It's not a weight, and it's not decoration.",
+      "gambar_hook": "",
+      "segmen": [
+        {
+          "teks": "It's called a ferrite bead, a ring of magnetic ceramic around the wire, usually hidden inside a plastic shell.",
+          "visual": {
+            "tipe": "fakta",
+            "label": "Fact",
+            "ikon": "🧲",
+            "teks": "Inside: a ring of *ferrite*"
+          }
+        },
+        {
+          "teks": "Its job is to suppress high-frequency electronic noise, the kind that can interfere with other devices.",
+          "visual": {
+            "tipe": "daftar",
+            "judul": "Its *job*",
+            "item": [
+              {
+                "ikon": "📶",
+                "teks": "Blocks high-frequency noise"
+              },
+              {
+                "ikon": "📻",
+                "teks": "Protects nearby electronics"
+              },
+              {
+                "ikon": "🔇",
+                "teks": "Keeps the signal clean"
+              }
+            ]
+          }
+        },
+        {
+          "teks": "It works like a filter. Normal power and slower signals pass through, while fast noise runs into resistance.",
+          "visual": {
+            "tipe": "banding",
+            "judul": "Who gets *through*?",
+            "kiri": {
+              "judul": "Slow signals",
+              "ikon": "✅",
+              "teks": "Pass right through"
+            },
+            "kanan": {
+              "judul": "Fast noise",
+              "ikon": "⛔",
+              "teks": "Gets blocked"
+            },
+            "warna_kiri": "mint",
+            "warna_kanan": "koral"
+          }
+        },
+        {
+          "teks": "That unwanted energy is turned into a tiny amount of heat, or bounced back up the cable.",
+          "visual": {
+            "tipe": "langkah",
+            "judul": "Where the *noise* goes",
+            "item": [
+              "Noise reaches the ferrite",
+              "Turned into a tiny bit of heat",
+              "Or reflected back"
+            ]
+          }
+        },
+        {
+          "teks": "It even works both ways, stopping noise from leaving your device and from getting in.",
+          "visual": {
+            "tipe": "fakta",
+            "label": "Bonus",
+            "ikon": "🔁",
+            "teks": "Works *both ways*"
+          }
+        }
+      ],
+      "penutup": "Tiny cylinder, quiet signals. Subscribe to You Should Know Republic for the next tiny thing.",
+      "deskripsi": "The little cylinder on some cables is a ferrite bead. It acts like a filter that suppresses high-frequency electronic noise, turning it into a tiny amount of heat or reflecting it back, and it stops interference both leaving and entering the device.",
+      "tag": [
+        "ferrite bead",
+        "cable cylinder",
+        "charger cable bump",
+        "emi noise",
+        "electronics explained",
+        "tech facts",
+        "how things work"
+      ],
+      "sumber": [
+        {
+          "judul": "Ferrite bead - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ferrite_bead"
+        }
+      ]
+    },
+    "durasi": 43.2,
+    "file": "/home/runner/work/pabrik-shorts/pabrik-shorts/hasil/20261122-0102-ferrite-bead-on-cables/video.mp4",
+    "status": "diunggah",
+    "youtube_id": "bXdOrkqtRns",
+    "url": "https://youtube.com/shorts/bXdOrkqtRns",
+    "waktu_unggah": "2026-11-22T01:38:09",
+    "privasi": "public"
   }
 ]
