@@ -1,0 +1,112 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Why is the bottom *dented*?",
+    "ikon": "🥤"
+  },
+  "simulasi": "dasar-kaleng.js",
+  "topik": "Concave dome on the bottom of a soda can",
+  "judul": "Why Do Soda Cans Have a Dent in the Bottom?",
+  "hook": "Flip a soda can over. That dent in the bottom isn't a defect. It's doing serious engineering.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "Inside a sealed soda, carbon dioxide pushes on every wall, and cans can hold up to 90 pounds per square inch.",
+      "visual": {
+        "tipe": "angka",
+        "angka": "90",
+        "satuan": "psi",
+        "ikon": "💨",
+        "keterangan": "pressure a soda can *can hold*"
+      }
+    },
+    {
+      "teks": "A flat bottom couldn't take as much pressure. The push would bow it outward.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "Flat vs *domed*",
+        "kiri": {
+          "judul": "Flat",
+          "ikon": "⚠",
+          "teks": "Bows outward"
+        },
+        "kanan": {
+          "judul": "Domed",
+          "ikon": "✅",
+          "teks": "Holds more pressure"
+        },
+        "warna_kiri": "koral",
+        "warna_kanan": "mint"
+      }
+    },
+    {
+      "teks": "Curving the bottom inward makes a dome, like an arch in a building, spreading the load out to the rim.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "FACT",
+        "ikon": "🏛",
+        "teks": "The dent works like an *arch*"
+      }
+    },
+    {
+      "teks": "That shape needs less metal than a flat bottom, and the pressure itself stiffens the thin walls.",
+      "visual": {
+        "tipe": "daftar",
+        "judul": "Why it *pays off*",
+        "item": [
+          {
+            "ikon": "🥤",
+            "teks": "Less metal than a flat bottom"
+          },
+          {
+            "ikon": "💨",
+            "teks": "Pressure stiffens thin walls"
+          }
+        ]
+      }
+    },
+    {
+      "teks": "The top is narrowed into a neck too, so the lid is smaller and saves even more metal.",
+      "visual": {
+        "tipe": "langkah",
+        "judul": "The *neck* trick",
+        "item": [
+          "Narrow the top",
+          "Smaller lid",
+          "Less aluminum"
+        ]
+      }
+    }
+  ],
+  "penutup": "A dent on purpose. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "The dent in the bottom of a soda can is a dome. It holds more internal pressure than a flat bottom and spreads the load like an architectural arch, using less metal. The narrowed neck at the top shrinks the lid and saves even more aluminum.",
+  "tag": [
+    "soda can",
+    "aluminum can",
+    "can bottom",
+    "engineering",
+    "how things work",
+    "design explained",
+    "everyday science",
+    "packaging"
+  ],
+  "sumber": [
+    {
+      "judul": "Food Republic: The reason canned soda is beveled on the bottom",
+      "url": "https://www.foodrepublic.com/1632680/why-canned-soda-beveled-bottom/"
+    },
+    {
+      "judul": "99% Invisible: Canny Design, cylindrical cans",
+      "url": "https://99percentinvisible.org/?p=15184"
+    },
+    {
+      "judul": "Hackaday: You betta recognize the aluminum beverage can",
+      "url": "https://hackaday.com/2015/04/17/you-betta-recognize-the-aluminum-beverage-can"
+    },
+    {
+      "judul": "Wikipedia: Drink can",
+      "url": "https://en.wikipedia.org/wiki/Drink_can"
+    }
+  ]
+}
