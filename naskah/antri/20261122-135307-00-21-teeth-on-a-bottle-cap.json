@@ -1,0 +1,119 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Why *21* teeth?",
+    "ikon": "🍺"
+  },
+  "simulasi": "gigi-tutup-botol.js",
+  "topik": "21 teeth on a bottle cap",
+  "judul": "Why Do Bottle Caps Have 21 Teeth?",
+  "hook": "Count the teeth on a metal bottle cap. The standard one has exactly twenty-one.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "The crown cap was patented by William Painter in 1892. His first caps had twenty-four teeth.",
+      "visual": {
+        "tipe": "angka",
+        "angka": "24",
+        "satuan": "teeth",
+        "keterangan": "Painter's first crown cap, *1892*",
+        "ikon": "👑"
+      }
+    },
+    {
+      "teks": "Those teeth don't seal anything. A capping machine crimps them down, so they lock under a small lip on the bottle's neck.",
+      "visual": {
+        "tipe": "langkah",
+        "judul": "How it *grips*",
+        "item": [
+          "Cap drops on",
+          "Machine crimps the teeth",
+          "Teeth lock under the lip"
+        ]
+      }
+    },
+    {
+      "teks": "The real seal is the liner pressed onto the bottle's mouth. It started as cork, and plastic discs took over in the 1960s.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "The *liner* seals",
+        "kiri": {
+          "judul": "Before",
+          "teks": "Cork disc",
+          "ikon": "🪵"
+        },
+        "kanan": {
+          "judul": "1960s on",
+          "teks": "Plastic disc",
+          "ikon": "💧"
+        },
+        "warna_kiri": "kuning",
+        "warna_kanan": "biru"
+      }
+    },
+    {
+      "teks": "Why twenty-one? Engineers weighed tightness of grip against how much the thin metal can take.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "The *trade-off*",
+        "kiri": {
+          "judul": "Grip",
+          "teks": "Tight on the bottle",
+          "ikon": "✊"
+        },
+        "kanan": {
+          "judul": "Metal",
+          "teks": "Thin steel bends",
+          "ikon": "⚠"
+        },
+        "warna_kiri": "mint",
+        "warna_kanan": "koral"
+      }
+    },
+    {
+      "teks": "Twenty-one became the standard, and most US bottles take the same twenty-six millimeter cap.",
+      "visual": {
+        "tipe": "angka",
+        "angka": "26",
+        "satuan": "mm",
+        "keterangan": "the standard US cap size",
+        "ikon": "📏"
+      }
+    }
+  ],
+  "penutup": "Twenty-one tiny teeth. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "William Painter patented the crown bottle cap in 1892 with 24 teeth; today's standard cap has 21. The teeth only crimp under the bottle's lip, while the liner (cork, then plastic from the 1960s) does the sealing. Fewer teeth balance grip against what the thin metal can take.",
+  "tag": [
+    "bottle cap",
+    "crown cap",
+    "21 teeth",
+    "william painter",
+    "how things work",
+    "design explained",
+    "beer bottle",
+    "everyday science"
+  ],
+  "sumber": [
+    {
+      "judul": "Wikipedia: Crown cork",
+      "url": "https://en.wikipedia.org/wiki/Crown_cork"
+    },
+    {
+      "judul": "Wikipedia: Bottle cap",
+      "url": "https://en.wikipedia.org/wiki/Bottle_cap"
+    },
+    {
+      "judul": "BYO: Crowning glory, a brief history of crown caps",
+      "url": "https://byo.com/articles/crowing-glory-a-brief-history-of-crown-caps/"
+    },
+    {
+      "judul": "UH Engines of Our Ingenuity 3366: Bottle Cap",
+      "url": "https://engines.egr.uh.edu/episode/3366"
+    },
+    {
+      "judul": "ASME: One Cap to Bottle Them All",
+      "url": "https://www.asme.org/topics-resources/content/one-cap-to-bottle-them-all"
+    }
+  ]
+}
