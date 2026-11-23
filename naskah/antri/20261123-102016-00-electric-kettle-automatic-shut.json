@@ -1,0 +1,103 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "How does a kettle *know*?",
+    "ikon": "☕"
+  },
+  "simulasi": "ketel-mati-otomatis.js",
+  "topik": "Electric kettle automatic shut-off",
+  "judul": "How Does a Kettle Know When to Switch Off?",
+  "hook": "Your electric kettle clicks off right when the water boils. But how does it know?",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "The secret is steam. Before boiling there's very little. At a full boil, it pours out.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "The signal is *steam*",
+        "kiri": {
+          "judul": "Heating",
+          "ikon": "💧",
+          "teks": "Very little steam"
+        },
+        "kanan": {
+          "judul": "Boiling",
+          "ikon": "💨",
+          "teks": "Steam pours out"
+        },
+        "warna_kiri": "biru",
+        "warna_kanan": "koral"
+      }
+    },
+    {
+      "teks": "A pipe inside the kettle carries that hot steam straight to a hidden switch.",
+      "visual": {
+        "tipe": "langkah",
+        "judul": "Where the *steam* goes",
+        "item": [
+          "Water boils",
+          "Steam enters a pipe",
+          "It heats a hidden switch"
+        ]
+      }
+    },
+    {
+      "teks": "The switch is a bimetallic strip: two metals bonded together. Heated, one expands more, so the strip bends.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "FACT",
+        "ikon": "🌡",
+        "teks": "Two bonded metals *bend* when heated"
+      }
+    },
+    {
+      "teks": "That bend cuts off the current. Click. The heating stops before the water can boil away.",
+      "visual": {
+        "tipe": "daftar",
+        "judul": "*Click*",
+        "item": [
+          {
+            "ikon": "⚡",
+            "teks": "Current is cut"
+          },
+          {
+            "ikon": "✅",
+            "teks": "Water can't boil away"
+          }
+        ]
+      }
+    },
+    {
+      "teks": "The Russell Hobbs K1 did this first, in 1955. It even works up mountains, where water boils at a lower temperature.",
+      "visual": {
+        "tipe": "angka",
+        "angka": "1955",
+        "keterangan": "first *fully automatic* kettle",
+        "ikon": "☕"
+      }
+    }
+  ],
+  "penutup": "It's waiting for steam. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "An electric kettle has no thermometer in the water. Steam from the boil travels through a pipe to a bimetallic strip, two bonded metals that expand at different rates, so the strip bends and cuts the current. The Russell Hobbs K1 of 1955 was the first fully automatic kettle, and the trick still works at high altitude.",
+  "tag": [
+    "electric kettle",
+    "bimetallic strip",
+    "how things work",
+    "kettle auto shut off",
+    "everyday science",
+    "engineering",
+    "design explained",
+    "steam"
+  ],
+  "sumber": [
+    {
+      "judul": "Wikipedia: Kettle",
+      "url": "https://en.wikipedia.org/wiki/Kettle"
+    },
+    {
+      "judul": "Wikipedia: Bimetallic strip",
+      "url": "https://en.wikipedia.org/wiki/Bimetallic_strip"
+    }
+  ]
+}
