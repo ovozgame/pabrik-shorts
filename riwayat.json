@@ -1477,5 +1477,133 @@
     "url": "https://youtube.com/shorts/pQKGy9Nh-Bk",
     "waktu_unggah": "2026-11-23T02:37:10",
     "privasi": "public"
+  },
+  {
+    "id": "20261124-0543-loose-hook-on-a-tape-measure",
+    "waktu": "2026-11-24T06:02:35",
+    "topik": "Loose hook on a tape measure",
+    "gaya": "infografis-3d",
+    "judul": "Why Is the Tape Measure Hook Loose?",
+    "deskripsi_lengkap": "The hook on a tape measure is loose on purpose. It slides by its own thickness, about 1/16 inch, so measurements are accurate both when you hook an edge and when you push against a wall. This is called true zero, so don't tighten the rivets or bend the hook.\n\nSource: SlashGear: Why do tape measures have loose ends? (https://www.slashgear.com/1823604/tape-measures-loose-ends-use-explained-what-for)\nSource: EngineerFix: Why is the end of a tape measure loose? (https://engineerfix.com/why-is-the-end-of-a-tape-measure-loose/)\nScript written with AI assistance (Claude), AI voice narration.\n\n#shorts #YouShouldKnow #DidYouKnow #TapeMeasureHook #TrueZero",
+    "tag": [
+      "tape measure hook",
+      "true zero",
+      "tape measure tips",
+      "diy tips",
+      "tools explained",
+      "woodworking",
+      "how things work"
+    ],
+    "naskah": {
+      "gaya": "infografis",
+      "visual_hook": {
+        "tipe": "sampul",
+        "judul": "Why is this hook *loose*?",
+        "ikon": "📏"
+      },
+      "simulasi": "kait-meteran.js",
+      "topik": "Loose hook on a tape measure",
+      "judul": "Why Is the Tape Measure Hook Loose?",
+      "hook": "That wobbly metal hook at the end of your tape measure isn't broken. It's loose on purpose.",
+      "gambar_hook": "",
+      "segmen": [
+        {
+          "teks": "The hook slides back and forth by its own thickness, which is about one sixteenth of an inch.",
+          "visual": {
+            "tipe": "angka",
+            "angka": "1/16",
+            "hitung": false,
+            "satuan": "inch of travel",
+            "ikon": "↔",
+            "keterangan": "the hook slides by *its own thickness*"
+          }
+        },
+        {
+          "teks": "When you hook it over an edge and pull, it slides out, so the measurement starts at the hook's inside face.",
+          "visual": {
+            "tipe": "langkah",
+            "judul": "Measuring from an *edge*",
+            "item": [
+              "Hook it over the edge",
+              "Pull the tape",
+              "Zero starts inside the hook"
+            ]
+          }
+        },
+        {
+          "teks": "When you push it against a wall, it slides in, so the measurement starts at the hook's outside face.",
+          "visual": {
+            "tipe": "banding",
+            "judul": "Same tape, *two zeros*",
+            "kiri": {
+              "judul": "Pull",
+              "ikon": "↩",
+              "teks": "Zero at the inside face"
+            },
+            "kanan": {
+              "judul": "Push",
+              "ikon": "🧱",
+              "teks": "Zero at the outside face"
+            },
+            "warna_kiri": "kuning",
+            "warna_kanan": "biru"
+          }
+        },
+        {
+          "teks": "That's called true zero. The sliding hook keeps both kinds of measurement accurate.",
+          "visual": {
+            "tipe": "fakta",
+            "label": "Fact",
+            "ikon": "✅",
+            "teks": "Loose hook = *true zero*"
+          }
+        },
+        {
+          "teks": "So never tighten those rivets, and keep the hook from getting bent, or every reading will be off.",
+          "visual": {
+            "tipe": "daftar",
+            "judul": "Keep it *accurate*",
+            "item": [
+              {
+                "ikon": "🔩",
+                "teks": "Never tighten the rivets"
+              },
+              {
+                "ikon": "⚠",
+                "teks": "A bent hook ruins every reading"
+              }
+            ]
+          }
+        }
+      ],
+      "penutup": "Loose on purpose. Subscribe to You Should Know Republic for the next tiny thing.",
+      "deskripsi": "The hook on a tape measure is loose on purpose. It slides by its own thickness, about 1/16 inch, so measurements are accurate both when you hook an edge and when you push against a wall. This is called true zero, so don't tighten the rivets or bend the hook.",
+      "tag": [
+        "tape measure hook",
+        "true zero",
+        "tape measure tips",
+        "diy tips",
+        "tools explained",
+        "woodworking",
+        "how things work"
+      ],
+      "sumber": [
+        {
+          "judul": "SlashGear: Why do tape measures have loose ends?",
+          "url": "https://www.slashgear.com/1823604/tape-measures-loose-ends-use-explained-what-for"
+        },
+        {
+          "judul": "EngineerFix: Why is the end of a tape measure loose?",
+          "url": "https://engineerfix.com/why-is-the-end-of-a-tape-measure-loose/"
+        }
+      ]
+    },
+    "durasi": 34.1,
+    "file": "/home/runner/work/pabrik-shorts/pabrik-shorts/hasil/20261124-0543-loose-hook-on-a-tape-measure/video.mp4",
+    "status": "diunggah",
+    "youtube_id": "UyIPGUg7MRk",
+    "url": "https://youtube.com/shorts/UyIPGUg7MRk",
+    "waktu_unggah": "2026-11-24T06:02:37",
+    "privasi": "public"
   }
 ]
