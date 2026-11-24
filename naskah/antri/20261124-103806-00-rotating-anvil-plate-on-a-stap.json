@@ -1,0 +1,104 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Your stapler has a *second mode*",
+    "ikon": "📎"
+  },
+  "simulasi": "landasan-stapler.js",
+  "topik": "Rotating anvil plate on a stapler",
+  "judul": "Why Does Your Stapler's Metal Plate Rotate?",
+  "hook": "There's a small metal plate under your stapler's nose. On many staplers, it secretly turns.",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "That plate is called the anvil. When a staple punches through the paper, its two legs land in the anvil's grooves.",
+      "visual": {
+        "tipe": "langkah",
+        "judul": "The *anvil*",
+        "item": [
+          "Staple punches through",
+          "Legs hit the grooves",
+          "Grooves bend the legs"
+        ]
+      }
+    },
+    {
+      "teks": "In the normal position, the grooves curl both legs inward, toward the middle. That's the permanent setting.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "FACT",
+        "ikon": "📎",
+        "teks": "Normal setting: legs fold *inward*"
+      }
+    },
+    {
+      "teks": "Now rotate the anvil 180 degrees. On some staplers it slides instead. A second pair of grooves moves into place.",
+      "visual": {
+        "tipe": "angka",
+        "angka": "180",
+        "satuan": "°",
+        "keterangan": "turn the plate for the *second setting*",
+        "ikon": "🔄"
+      }
+    },
+    {
+      "teks": "This time the legs bend outward, leaving the staple nearly flat. It's called pinning.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "Two ways to *staple*",
+        "kiri": {
+          "judul": "Permanent",
+          "ikon": "📎",
+          "teks": "Legs fold inward"
+        },
+        "kanan": {
+          "judul": "Pinning",
+          "ikon": "📌",
+          "teks": "Legs fold outward"
+        },
+        "warna_kiri": "mint",
+        "warna_kanan": "koral"
+      }
+    },
+    {
+      "teks": "A pinned staple holds more weakly, but it's much easier to remove. Perfect for papers you'll separate later.",
+      "visual": {
+        "tipe": "daftar",
+        "judul": "Why *pin*?",
+        "item": [
+          {
+            "ikon": "📄",
+            "teks": "Temporary fastening"
+          },
+          {
+            "ikon": "✅",
+            "teks": "Much easier to remove"
+          }
+        ]
+      }
+    }
+  ],
+  "penutup": "Check your stapler tonight. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "The small metal plate under a stapler's nose is the anvil, and on many staplers it has two settings. The normal one bends the staple's legs inward for a permanent hold. Rotate it 180 degrees (or slide it) and the legs bend outward instead, called pinning, which holds more weakly but is much easier to remove. Some simple staplers have a fixed anvil.",
+  "tag": [
+    "stapler",
+    "stapler anvil",
+    "pinning",
+    "office hacks",
+    "how things work",
+    "everyday design",
+    "design explained",
+    "hidden features"
+  ],
+  "sumber": [
+    {
+      "judul": "Wikipedia: Stapler",
+      "url": "https://en.wikipedia.org/wiki/Stapler"
+    },
+    {
+      "judul": "Wikipedia: Staple (fastener)",
+      "url": "https://en.wikipedia.org/wiki/Staple_(fastener)"
+    }
+  ]
+}
