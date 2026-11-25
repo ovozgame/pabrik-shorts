@@ -1,0 +1,99 @@
+{
+  "gaya": "infografis",
+  "visual_hook": {
+    "tipe": "sampul",
+    "judul": "Why do plug prongs have *holes*?",
+    "ikon": "🔌"
+  },
+  "simulasi": "lubang-steker.js",
+  "topik": "Holes in the prongs of American plugs",
+  "judul": "Why Do Plug Prongs Have Holes?",
+  "hook": "Look at an American plug. Each flat prong has a small hole near the tip. Why?",
+  "gambar_hook": "",
+  "segmen": [
+    {
+      "teks": "Many people guess that bumps inside the outlet snap into them. But the holes are optional. Some plugs have none.",
+      "visual": {
+        "tipe": "fakta",
+        "label": "MYTH",
+        "ikon": "🔌",
+        "teks": "The holes are there so the outlet can *grip* the plug"
+      }
+    },
+    {
+      "teks": "The real reason is boring: convenience in manufacturing. If the hole is there, its diameter and position are specified.",
+      "visual": {
+        "tipe": "daftar",
+        "judul": "The *real* reason",
+        "item": [
+          {
+            "ikon": "🏭",
+            "teks": "Convenience in manufacturing"
+          },
+          {
+            "ikon": "📏",
+            "teks": "Set diameter and position"
+          }
+        ]
+      }
+    },
+    {
+      "teks": "But people found uses. A tiny padlock through the hole physically stops the plug from entering an outlet.",
+      "visual": {
+        "tipe": "langkah",
+        "judul": "Plug *lockout*",
+        "item": [
+          "Padlock through the hole",
+          "Plug can't be inserted",
+          "Equipment stays off"
+        ]
+      }
+    },
+    {
+      "teks": "And since at least 1949, inventors have designed outlets with latches that catch those holes.",
+      "visual": {
+        "tipe": "angka",
+        "angka": "1949",
+        "keterangan": "latching outlets date back *at least* this far",
+        "ikon": "🔒"
+      }
+    },
+    {
+      "teks": "Bonus: the ground pin is an eighth of an inch longer, so the device is grounded before power connects.",
+      "visual": {
+        "tipe": "banding",
+        "judul": "Which touches *first*?",
+        "kiri": {
+          "judul": "Ground pin",
+          "ikon": "✅",
+          "teks": "1/8 inch longer"
+        },
+        "kanan": {
+          "judul": "Power blades",
+          "ikon": "⚡",
+          "teks": "Connect after"
+        },
+        "warna_kiri": "mint",
+        "warna_kanan": "kuning"
+      }
+    }
+  ],
+  "penutup": "Tiny hole, long story. Subscribe to You Should Know Republic for the next tiny thing.",
+  "deskripsi": "The small holes near the tips of American (NEMA) plug blades are not required for the plug to work: they are a convenience in manufacturing, and when present their diameter and position are specified. People have found uses for them, from small lockout padlocks that stop a plug being inserted to latching outlets invented since at least 1949. Bonus: the ground pin is 1/8 inch longer, so a device is grounded before power connects.",
+  "tag": [
+    "plug holes",
+    "electrical plug",
+    "NEMA plug",
+    "prong holes",
+    "how things work",
+    "everyday design",
+    "design explained",
+    "myth busting"
+  ],
+  "sumber": [
+    {
+      "judul": "Wikipedia: NEMA connector",
+      "url": "https://en.wikipedia.org/wiki/NEMA_connector"
+    }
+  ]
+}
